@@ -122,6 +122,9 @@ If the project includes community engagement:
 - Running the campaign on social media for how many weeks?
 - Other?
 
+If the project already has DataTokens published:
+- Please list all the DataToken DIDs (comma deliniated)
+
 ### Project Deliverables - Roadmap
 
 - Any prior work completed thus far?
