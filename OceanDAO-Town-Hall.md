@@ -9,7 +9,7 @@ Future:
 
 
 
-* [Town Hall 45](Town-Hall-45) - Wed Oct 20, 2021 at 15:00 GMT
+
 * [Town Hall 46](Town-Hall-46) - Wed Oct 27, 2021 at 15:00 GMT
 * [Town Hall 47](Town-Hall-47) - Wed Nov 3, 2021 at 15:00 GMT
 * [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 15:00 GMT
@@ -21,7 +21,7 @@ Future:
 
 Previous:
 
-
+* [Town Hall 45](Town-Hall-45) - Wed Oct 20, 2021 at 15:00 GMT
 * [Town Hall 44](Town-Hall-44) - Wed Oct 13, 2021 at 15:00 GMT
 * [Town Hall 43](Town-Hall-43) - Wed Oct 6, 2021 at 15:00 GMT
 * [Town Hall 42](Town-Hall-42) - Wed Sep 29, 2021 at 15:00 GMT
