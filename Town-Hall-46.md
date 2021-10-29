@@ -1,5 +1,10 @@
 OceanDAO Town Hall is every Wednesday at 3:00pm GMT
 
+
+## Recording
+
+https://us02web.zoom.us/rec/share/R50gj-TqHEC70mWYNEju4si6FuShYNKIqULspN3RJ05xHV4DIpUTnwhGPOEf3qLA.rrlXb_CKK-luC8fD?startTime=1635346445000
+
 ## Agenda
 
 - OceanDAO Round 11
