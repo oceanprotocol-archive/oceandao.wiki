@@ -2,7 +2,9 @@ OceanDAO Town Hall is every Wednesday at 3:00pm GMT
 
 ## Agenda
 
-- 
+- Round 11 Proposal Deadline
+- Project Updates
+- DeltaDAO Deep Share
 
 ## Zoom Link
 
