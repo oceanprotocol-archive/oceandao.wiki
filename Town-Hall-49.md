@@ -1,4 +1,4 @@
-OceanDAO Town Hall is every Wednesday at 3:00pm GMT
+OceanDAO Town Hall is every Wednesday at 4:00pm GMT
 
 ## Agenda
 
