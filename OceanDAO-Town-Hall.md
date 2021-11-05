@@ -9,8 +9,8 @@ Future:
 
 
 
-* [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 15:00 GMT
-* [Town Hall 49](Town-Hall-49) - Wed Nov 17, 2021 at 15:00 GMT
+* [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 16:00 GMT
+* [Town Hall 49](Town-Hall-49) - Wed Nov 17, 2021 at 16:00 GMT
 
 
 
