@@ -4,9 +4,11 @@ See all of the proposals [here](https://port.oceanprotocol.com/c/oceandao/56); f
 
 Questions, [join the Discord conversation](https://discord.com/channels/612953348487905282/776848812534398986).
 
+Weighted Voting:
+
 ## How To Vote:
 
-![](https://miro.medium.com/max/1050/0*xy_BvLdqNnvVvdYv)
+![add weighted voting screenshot]()
 
 - Once voting begins you will see the active proposals on the ballot.
 - Connect your Web3 wallet containing your OCEAN tokens.
