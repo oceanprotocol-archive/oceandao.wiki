@@ -1,5 +1,3 @@
-* ****PLEASE NOTE: We have migrated from all proposals in the same voting ballot to individual yes/no proposal voting 
-
 Voting will take place on: [vote.oceanprotocol.com](https://vote.oceanprotocol.com/)
 
 See all of the proposals [here](https://port.oceanprotocol.com/c/oceandao/56); filter by round.
