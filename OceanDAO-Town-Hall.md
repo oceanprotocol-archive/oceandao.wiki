@@ -1,7 +1,7 @@
 
 The Town Hall is a videochat among community members, open to all. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
 
-🚨🚨 Attn: OceanDAO Town Hall time has been moved to 5PM Berlin Time. It is still on Wednesdays 🚨🚨
+🚨🚨 Attn: OceanDAO Town Hall time has been moved to 4PM GMT. It is still on Wednesdays 🚨🚨
 
 
 **Town hall events:**
@@ -12,8 +12,8 @@ Future:
 
 
 
-* [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 5pm Berlin Time
-* [Town Hall 49](Town-Hall-49) - Wed Nov 17, 2021 at 5pm Berlin Time
+* [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 4PM GMT
+* [Town Hall 49](Town-Hall-49) - Wed Nov 17, 2021 at 4PM GMT
 
 
 
