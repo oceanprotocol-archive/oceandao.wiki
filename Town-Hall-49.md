@@ -21,7 +21,7 @@ https://calendar.google.com/calendar/embed?src=15pospk3r14ebelvbcci53k6p83od9mi%
 (subject to change)
 
 Topic: OceanDAO Town Hall
-Time: 03:00 PM Greenwich Mean Time
+Time: 04:00 PM Greenwich Mean Time
         Every week on Wed
 
 Please download and import the following iCalendar (.ics) files to your calendar system.
@@ -50,5 +50,3 @@ Dial by your location
 Meeting ID: 812 1610 2562
 Passcode: 231782
 Find your local number: https://us02web.zoom.us/u/kdMs8N3xml
-
-
