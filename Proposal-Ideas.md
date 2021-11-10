@@ -129,8 +129,8 @@ The best way to help improve Ocean core software is to start engaging with other
 Your project proposal could be to simply "help address Github issues in components x & y" and we'd be very happy with if you did it effectively:). Here are GitHub issues of our core repos: [Ocean Market](https://github.com/oceanprotocol/market/issues), [Provider](https://github.com/oceanprotocol/provider/issues), [ocean.js](https://github.com/oceanprotocol/ocean.js/issues), [React hooks](https://github.com/oceanprotocol/react/issues), [ocean.py](https://github.com/oceanprotocol/ocean.py/issues) 
 
 #### Other Ideas
-Proposals that work on any of the following fall under the “Core Tech Initiatives” earmark, for air cover when voting.
-Ref: [Round 11 - Core Tech Earmark](https://blog.oceanprotocol.com/oceandao-round-11-is-live-2b8ea0205074)
+Proposals that work on any of the following fall under the “Core Tech Initiatives” earmark, for air cover when voting.  
+Ref: [Round 11 - Core Tech Earmark](https://blog.oceanprotocol.com/oceandao-round-11-is-live-2b8ea0205074)  
 * Enhance Ocean's Fine-Grained Permissions to support Verifiable Credentials (vs just Ethereum addresses) in allowlist and denylist. (The schema already allows it.)
 * First-class integration with WebSockets as a data service. It would include a fork of Ocean Provider, plus affordances elsewhere in the stack.
 * First-class integration with Arweave as a data service. It may already have some support; this needs to be validated. Then the aim is to remove friction and leverage Arweave more fully. It may be as a fork of Ocean Provider, and/or elsewhere in the stack
