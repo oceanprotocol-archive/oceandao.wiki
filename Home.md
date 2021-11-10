@@ -45,17 +45,17 @@ The **[OceanDAO Governance Evolution Call](https://github.com/oceanprotocol/ocea
 ### Discord
 Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collaboration and discussion. 
 
-## OceanDAO Round 11
+## OceanDAO Round 12
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Max Funding Amount** | **Total Round Funding Available** | **Round Earmark** |
 | --                             | --                        | --                        |  --                             | -- | -- | -- |  -- |
-| [Round 11](https://port.oceanprotocol.com/c/oceandao/round-11/71)  | Nov 2, 2021 at 23:59 GMT  | Ends Nov 4, 2021 at 23:59 GMT  | Nov 4, 2021 at 23:59 GMT  | Nov 8, 2021 at 23:59 PM GMT| $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
+| [Round 12](https://port.oceanprotocol.com/c/oceandao/round-12/72)  | Dec 7, 2021 at 23:59 GMT  | Ends Dec 9, 2021 at 23:59 GMT  | Dec 9, 2021 at 23:59 GMT  | Dec 13, 2021 at 23:59 PM GMT| $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
 
 PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how much OCEAN will be awarded if a proposal is voted to receive a grant. This is done automatically and updated in our [Funding Rounds Airtable](https://airtable.com/shrvk1ENKwlG8vOBL).
 
-### [R11 Update] Funding Levels
+### [R12 Update] Funding Levels
 OceanDAO is on a path of growth and sustainability. It builds upon fundamental concepts of decentralization, and delivering the required components for participants to self-actualize. As projects complete their outcomes, and deliver towards their ROI, the DAO should provide support to continue scaling. As teams complete their proposals, they may access increased funding.
 
 **[1 - New Project :fish:]**
@@ -78,9 +78,9 @@ OceanDAO is on a path of growth and sustainability. It builds upon fundamental c
 
 ### Important Links
 
-Visit the [Round 11 - Proposals Page](https://oceandao.notion.site/Round-11-Proposals-df939b8b91654ea4aab6006de00fd955) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 12 - Proposals Page](https://www.notion.so/oceandao/Round-12-Proposals-eb26b46ac9b74604a108049ed7892a9a) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 11 - Vote Page](https://oceandao.notion.site/Round-11-Votes-fb8c4538405e4f10bcbcaa7c10bbf060) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 12 - Vote Page](https://www.notion.so/oceandao/Round-12-Votes-a90a573bf815437abb37f38258d4382b) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
