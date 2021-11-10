@@ -122,7 +122,7 @@ Here are some integrations that unlock data, which we're particularly interested
 
 
 
-## 4. Build / improve core Ocean software
+## 4. Build / improve core Ocean software ("Core Tech Initiatives" Earmark)
 
 The best way to help improve Ocean core software is to start engaging with other core contributors on specific issues listed on [Ocean Protocol Github](https://github.com/oceanprotocol). With time, you will be positioned to take bigger leaps.
 
