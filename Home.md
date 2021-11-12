@@ -47,7 +47,7 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 
 PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how much OCEAN will be awarded if a proposal is voted to receive a grant. This is done automatically and updated in our [Funding Rounds Airtable](https://airtable.com/shrvk1ENKwlG8vOBL).
 
-<u>Grant Funding Categories:</u>
+### Grant Funding Categories:
 - Build / improve applications or integrations to Ocean
 - Outreach / community / spread awareness (grants don't need to be technical in nature)
 - Unleash data
