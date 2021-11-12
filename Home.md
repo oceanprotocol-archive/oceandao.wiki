@@ -19,7 +19,7 @@ OceanDAO offers community grants curated by the broader community of OCEAN holde
 
 OceanDAO is a great way to get involved, by doing a project or by voting in OCEAN to help steer the future of the ecosystem.
 
-Funding is for projects of these types:
+Grant Funding Categories:
 - Build / improve applications or integrations to Ocean
 - Outreach / community / spread awareness (grants don't need to be technical in nature)
 - Unleash data
