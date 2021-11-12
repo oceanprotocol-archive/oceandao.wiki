@@ -55,8 +55,20 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 
 PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how much OCEAN will be awarded if a proposal is voted to receive a grant. This is done automatically and updated in our [Funding Rounds Airtable](https://airtable.com/shrvk1ENKwlG8vOBL).
 
-### [R12 Update] Funding Levels
+### [R12 Update] Funding Tiers
 OceanDAO is on a path of growth and sustainability. It builds upon fundamental concepts of decentralization, and delivering the required components for participants to self-actualize. As projects complete their outcomes, and deliver towards their ROI, the DAO should provide support to continue scaling. As teams complete their proposals, they may access increased funding.
+
+
+"Unleashing Data” Project Category:
+**[1 - New Project :fish:]**
+- **Funding Ceiling:** $3k USD
+- **Requires:** Open to All
+
+**[2 - Existing Project 🐠]**
+- **Funding Ceiling:** $10k USD
+- **Requires:** $1,000 USD of legitimate consumptions in the previous month AND the team has received less than $30,000 USD funding total.
+
+All other Categories (max per team):
 
 **[1 - New Project :fish:]**
 - **Funding Ceiling:** $3k USD
