@@ -19,14 +19,6 @@ OceanDAO offers community grants curated by the broader community of OCEAN holde
 
 OceanDAO is a great way to get involved, by doing a project or by voting in OCEAN to help steer the future of the ecosystem.
 
-Grant Funding Categories:
-- Build / improve applications or integrations to Ocean
-- Outreach / community / spread awareness (grants don't need to be technical in nature)
-- Unleash data
-- Build / improve core Ocean software
-- Improvements to OceanDAO 
-
-[Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date. 
 
 ## Discussion
 
@@ -54,6 +46,15 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 | [Round 12](https://port.oceanprotocol.com/c/oceandao/round-12/72)  | Dec 7, 2021 at 23:59 GMT  | Ends Dec 9, 2021 at 23:59 GMT  | Dec 9, 2021 at 23:59 GMT  | Dec 13, 2021 at 23:59 PM GMT| $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
 
 PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how much OCEAN will be awarded if a proposal is voted to receive a grant. This is done automatically and updated in our [Funding Rounds Airtable](https://airtable.com/shrvk1ENKwlG8vOBL).
+
+<u>Grant Funding Categories:</u>
+- Build / improve applications or integrations to Ocean
+- Outreach / community / spread awareness (grants don't need to be technical in nature)
+- Unleash data
+- Build / improve core Ocean software
+- Improvements to OceanDAO 
+
+[Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date. 
 
 ### [R12 Update] Funding Tiers
 OceanDAO is on a path of growth and sustainability. It builds upon fundamental concepts of decentralization, and delivering the required components for participants to self-actualize. As projects complete their outcomes, and deliver towards their ROI, the DAO should provide support to continue scaling. As teams complete their proposals, they may access increased funding.
