@@ -1,6 +1,6 @@
 
 
-## PLEASE NOTE: the “OceanDAO Governance Design Call” has now been **sunset** and the “Parameters Roadmap WG” will be addressing these topics.
+## 🚨PLEASE NOTE: the “OceanDAO Governance Design Call” has now been **sunset** and the “Parameters Roadmap WG” will be addressing these topics.🚨
 
 ### OceanDAO Governance Evolution Call
 
