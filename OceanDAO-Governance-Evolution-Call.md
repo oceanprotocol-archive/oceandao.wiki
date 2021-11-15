@@ -1,3 +1,7 @@
+
+
+## PLEASE NOTE: the “OceanDAO Governance Design Call” has now been **sunset** and the “Parameters Roadmap WG” will be addressing these topics.
+
 ### OceanDAO Governance Evolution Call
 
 Monthly OceanDAO Governance Design community calls. Discussion about OceanDAO roadmap, rules, mechanisms, and governance. Bring feedback, improvements, or new ideas all together. All collaboration is welcome.
