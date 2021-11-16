@@ -1,5 +1,3 @@
-# Value Add
-
 OceanDAO’s emphasis on ROI > 1 was a useful construct from a purely mechanical perspective. But in practice it focused too much on a stark, objective ROI number that could be very hard to measure. How do you measure ROI for improving documentation? Yet there is value being created. Projects shouldn’t need a business orientation.
 
 So we have shifted OceanDAO focus away from “ROI > 1”, and towards “value add” with a larger emphasis on community. It’s a softer, gentler DAO that gives more space and freedom for experimentation.
