@@ -51,7 +51,7 @@ PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN tok
 [Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date. 
 
 ### [R12 Update] Funding Tiers
-OceanDAO is on a path of growth and sustainability. It builds upon fundamental concepts of decentralization, and delivering the required components for participants to self-actualize. As projects complete their outcomes, and deliver towards their ROI, the DAO should provide support to continue scaling. As teams complete their proposals, they may access increased funding.
+As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
 
 <u>"Unleashing Data” Project Category:</u>
@@ -100,7 +100,7 @@ You can view our [Public Roadmap](https://blog.oceanprotocol.com/oceandao-roadma
 
 ## Project Submission Criteria
 
-Project criteria: (1) [ROI](On-ROI) towards growth, (2) aligned with Ocean mission, (3) meet a minimum proposal requirement, (4) One Project/One proposal.
+Project criteria: (1) [Value-add](Value-add), (2) aligned with Ocean mission, (3) meet a minimum proposal requirement, (4) One Project/One proposal.
 
 Important Details are at [Project Criteria](project-criteria).
 
@@ -159,8 +159,8 @@ You can [learn more about our Roadmap](https://blog.oceanprotocol.com/oceandao-r
 ## Further resources
 
 * **[FAQ](FAQ)** - Frequently Asked Questions
+* **[Value-Add](Value-Add)** - Criteria for teams, on value-add to Ocean ecosystem
 * **[Proposal Ideas](Proposal-Ideas)** - Holds many proposal ideas, including ones by the Ocean core team
-* **[On ROI](On-ROI)** - Return on Investment (ROI) is a key criterion. Here's some ways to think about it.
 * "Introducing OceanDAO", Ocean blog, Nov 30, 2020 [[link]](https://blog.oceanprotocol.com/introducing-oceandao-efe9ed681b84)
 * "The Web3 Sustainability Loop (OceanDAO context)", Ocean blog, Sep 1, 2020, [[link]](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e)
 
