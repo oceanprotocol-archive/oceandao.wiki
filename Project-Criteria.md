@@ -3,7 +3,7 @@
 Project criteria: 
 1. Adds Value to the Ocean Ecosystem
 1. Aligned with Ocean mission
-1. Meet a minimum proposal requirement.
+1. Meet a minimum proposal requirement
 1. One Project / One Proposal
 
 ## Details of Criteria
@@ -11,6 +11,8 @@ Project criteria:
 In OceanDAO, governance is about directing the flow of resources towards the teams and projects that offer the best chance for growth. OCEAN holders are incentivized to do work to learn more about each team and project proposal, and then use OceanDAO to vote for the most promising teams/projects.
 
 When proposing a project, these are the three criteria to keep in consideration: (1) Adds Value to Ocean (2) aligned with Ocean **mission**. Projects that fail (2) will not be considered for voting. Once voting opens, only criterion (1) remains. Additionally, your proposal must (3) meet a minimum proposal requirement and make sure to understand that (4) One Project / One proposal. Let’s elaborate!
+
+***
 
 **Criterion (1). Adds Value to the Ocean Ecosystem.**
 OceanDAO’s emphasis on ROI > 1 was a useful construct from a purely mechanical perspective. But in practice it focused too much on a stark, objective ROI number that could be very hard to measure. How do you measure ROI for improving documentation? Yet there is value being created. Projects shouldn’t need a business orientation.
