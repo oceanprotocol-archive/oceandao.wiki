@@ -35,8 +35,3 @@ When proposing a project, these are the three criteria to keep in consideration:
 At the end of the day what matters is not how many projects you are on BUT shipping the actual project deliverables. And if you’re unable to ship your deliverables, the community has the ability to ask questions and vote how they choose.
 
 Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page to learn how to submit updates to your project.
-
-
-## On ROI
-
-The criteria of ROI -- Return on Investment -- will take particular care. The [ROI page](On-Roi) has detailed info.
