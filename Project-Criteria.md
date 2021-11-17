@@ -14,10 +14,10 @@ When proposing a project, these are the three criteria to keep in consideration:
 
 **Criterion (1). On average, value added to the Ocean ecosystem must exceed the grant value spent.**
 - Ways that a team might add value:
-* usage of Ocean
-* viability
-* community active-ness
-* adding value to overall community
+1. usage of Ocean
+1. viability
+1. community active-ness
+1. adding value to overall community
 - This is a short list, on purpose. It balances tech & viability, with community. 
 - Motivation: We want a “snowball effect” for ecosystem growth, where more funds granted leads to more funds available for grants in the future. 
 - Details on how to estimate expected [ROI here](On-ROI).
