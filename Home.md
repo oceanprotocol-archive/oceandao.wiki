@@ -102,10 +102,10 @@ You can view our [Public Roadmap](https://blog.oceanprotocol.com/oceandao-roadma
 
 Project criteria:
 
-(1) Value Add
-(2) aligned with Ocean mission
-(3) meet a minimum proposal requirement
-(4) One Project/One proposal.
+* (1) Value Add
+* (2) aligned with Ocean mission
+* (3) meet a minimum proposal requirement
+* (4) One Project/One proposal.
 
 Important Details are at [Project Criteria](project-criteria).
 
