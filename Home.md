@@ -48,7 +48,13 @@ PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN tok
 - Build / improve core Ocean software
 - Improvements to OceanDAO 
 
-[Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date. 
+[Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date.
+
+
+### Project Updates
+
+If you have previously received a grant you must submit a Project Update to be eligible for a new round of funding.
+Please Visit and view overall standings at [Project Standings](https://oceandao.notion.site/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page.
 
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
@@ -91,8 +97,6 @@ Visit the [Round 12 - Proposals Page](https://www.notion.so/oceandao/Round-12-Pr
 Or you can visit the [Round 12 - Vote Page](https://www.notion.so/oceandao/Round-12-Votes-a90a573bf815437abb37f38258d4382b) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
-
-To submit a Project Update and view overall standings, you can visit the [Project Standings](https://oceandao.notion.site/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page.
 
 To understand Funding Rounds & Grants history, you can view our [Future and Previous Rounds Page](https://oceandao.notion.site/Funding-Round-Recipients-3cadee15c7c14ee2a6f1ab61de70dfc2).
 
