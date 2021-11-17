@@ -15,13 +15,13 @@ When proposing a project, these are the three criteria to keep in consideration:
 ***
 
 **Criterion (1). Adds Value to the Ocean Ecosystem.**
+
 OceanDAO’s emphasis on ROI > 1 was a useful construct from a purely mechanical perspective. But in practice it focused too much on a stark, objective ROI number that could be very hard to measure. How do you measure ROI for improving documentation? Yet there is value being created. Projects shouldn’t need a business orientation.
 
 So we have shifted OceanDAO focus away from “ROI > 1”, and towards “value add” with a larger emphasis on community. It’s a softer, gentler DAO that gives more space and freedom for experimentation.
 
 To reflect this shift, here is an updated criteria for projects around “value add” and community.
 
-Project Criteria
 
 Ways that a team might add value:
 1. Usage of Ocean — how well might the project drive usage of Ocean?
@@ -33,11 +33,13 @@ This is a short list, on purpose. It balances tech & viability, with community.
 
 
 **Criterion (2). The project must help to promote the Ocean’s mission & values (or at least not work against them).**
+
 - Mission & values. Ocean’s mission is to equalize the opportunity for people to access data. Ocean’s values, and further details, are [here](https://blog.oceanprotocol.com/mission-values-for-ocean-protocol-aba998e95b8).
 - Any project that pays or rewards for voting in any way **will disqualify the project** from the round.
 - Any project that infringes copyright, or licensing agreements **may be blacklisted**.
 
 **Criterion (3). Minimum Proposal Requirement.**
+
 - Anyone can propose a project to OceanDAO. However, to be considered, you **must have at least 500 OCEAN** in the same Ethereum wallet as listed in your proposal by the time the proposal process ends. If selected for a grant, this will be the same wallet where you will receive your grant funding. This helps to filter towards people with a vested interest or “skin in the game” in OCEAN - that is, Ocean community members. Ocean Protocol team members will verify.
 - You need to have 500 OCEAN in specifically an ETH Wallet address (OCEAN on other blockchains will not be accepted for the 500 minimum parameter; eg BSC or Polygon are ineligible).
 
