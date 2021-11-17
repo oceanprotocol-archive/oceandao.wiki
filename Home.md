@@ -100,7 +100,12 @@ You can view our [Public Roadmap](https://blog.oceanprotocol.com/oceandao-roadma
 
 ## Project Submission Criteria
 
-Project criteria: (1) [Value-add](Value-add), (2) aligned with Ocean mission, (3) meet a minimum proposal requirement, (4) One Project/One proposal.
+Project criteria:
+
+(1) Value Add
+(2) aligned with Ocean mission
+(3) meet a minimum proposal requirement
+(4) One Project/One proposal.
 
 Important Details are at [Project Criteria](project-criteria).
 
