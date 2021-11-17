@@ -1,7 +1,7 @@
 ## Summary
 
 Project criteria: 
-1. Return on Investment [(ROI)](On-Roi) towards growth
+1. Adds Value to the Ocean Ecosystem
 1. Aligned with Ocean mission
 1. Meet a minimum proposal requirement.
 1. One Project / One Proposal
@@ -10,12 +10,20 @@ Project criteria:
 
 In OceanDAO, governance is about directing the flow of resources towards the teams and projects that offer the best chance for growth. OCEAN holders are incentivized to do work to learn more about each team and project proposal, and then use OceanDAO to vote for the most promising teams/projects.
 
-When proposing a project, these are the three criteria to keep in consideration: (1) ROI towards **growth** (2) aligned with Ocean **mission**. Projects that fail (2) will not be considered for voting. Once voting opens, only criterion (1) remains. Additionally, your proposal must (3) meet a minimum proposal requirement and make sure to understand that (4) One Project / One proposal. Let’s elaborate!
+When proposing a project, these are the three criteria to keep in consideration: (1) Adds Value to Ocean (2) aligned with Ocean **mission**. Projects that fail (2) will not be considered for voting. Once voting opens, only criterion (1) remains. Additionally, your proposal must (3) meet a minimum proposal requirement and make sure to understand that (4) One Project / One proposal. Let’s elaborate!
 
 **Criterion (1). On average, value added to the Ocean ecosystem must exceed the grant value spent.**
-- That is, the average “return on investment” (ROI) must be > 1.0. Value added by a project is hard to know in advance. Some will fail; others will succeed and bring 10x value. But this must hold true on average across projects. 
-- Motivation: We want a “snowball effect” for ecosystem growth, where more funds granted leads to more funds available for grants in the future. This will happen with more network revenue or a rise in OCEAN.
+- Ways that a team might add value:
+* usage of Ocean
+* viability
+* community active-ness
+* adding value to overall community
+- This is a short list, on purpose. It balances tech & viability, with community. 
+- Motivation: We want a “snowball effect” for ecosystem growth, where more funds granted leads to more funds available for grants in the future. 
 - Details on how to estimate expected [ROI here](On-ROI).
+- It is explicitly not “ROI > 1”; rather, it emphasizes community. Projects do not need a business orientation. 
+- “Value add” not “ROI”.
+
 
 **Criterion (2). The project must help to promote the Ocean’s mission & values (or at least not work against them).**
 - Mission & values. Ocean’s mission is to equalize the opportunity for people to access data. Ocean’s values, and further details, are [here](https://blog.oceanprotocol.com/mission-values-for-ocean-protocol-aba998e95b8).
