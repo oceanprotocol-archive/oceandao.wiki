@@ -53,7 +53,7 @@ PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN tok
 
 ### Project Updates
 
-If you have previously received a grant you must submit a Project Update to be eligible for a new round of funding.
+If you have previously received a grant **you must submit a Project Update to be eligible for a new round** of funding.
 Please Visit and view overall standings at [Project Standings](https://oceandao.notion.site/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page.
 
 ### [R12 Update] Funding Tiers
