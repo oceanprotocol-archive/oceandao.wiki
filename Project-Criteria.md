@@ -3,8 +3,7 @@
 Project criteria: 
 1. Adds Value to the Ocean Ecosystem
 1. Aligned with Ocean mission
-1. Meet a minimum proposal requirement
-1. One Project / One Proposal
+1. OCEAN holding requirement
 
 ## Details of Criteria
 
@@ -32,17 +31,11 @@ Note: OceanDAO used to emphasize "ROI > 1". This a useful construct from a purel
 - Any project that pays or rewards for voting in any way **will disqualify the project** from the round.
 - Any project that infringes copyright, or licensing agreements **may be blacklisted**.
 
-**Criterion (3). Minimum Proposal Requirement.**
+**Criterion (3). OCEAN Holding Requirement.**
 
 - Anyone can propose a project to OceanDAO. However, to be considered, you **must have at least 500 OCEAN** in the same Ethereum wallet as listed in your proposal by the time the proposal process ends. If selected for a grant, this will be the same wallet where you will receive your grant funding. This helps to filter towards people with a vested interest or “skin in the game” in OCEAN - that is, Ocean community members. Ocean Protocol team members will verify.
 - You need to have 500 OCEAN in specifically an ETH Wallet address (OCEAN on other blockchains will not be accepted for the 500 minimum parameter; eg BSC or Polygon are ineligible).
 
-**Criterion (4). One Project / One Proposal**
-
-- We have increased the ability for teams to access more funding. Each project should only submit one proposal per funding round. 
-- We ask every individual to list themselves as part of the "Core Team" or "Advisor" on any number of teams.
-- If a “Core Team” member has previously received a grant, any project in the future with that participant will not be eligible for a “New Team” earmark. The [Grant Proposal Template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template) has been updated to make this easy.
-
-At the end of the day what matters is not how many projects you are on BUT shipping the actual project deliverables. And if you’re unable to ship your deliverables, the community has the ability to ask questions and vote how they choose.
+Note: the "One Project / One Proposal" criterion has been retired. At the end of the day what matters is not how many projects you are on BUT shipping the actual project deliverables.
 
 Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page to learn how to submit updates to your project.
