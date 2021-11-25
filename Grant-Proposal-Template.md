@@ -2,7 +2,7 @@
 # Instructions
 
 Instructions:
-1. Fill out the template <u>as applicable</u> below.
+1. Fill out the template below.
 2. Projects must meet the "**[Project Submission Criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria)**".
 3. Submit the Proposal on **[OceanDAO Port Forum](https://port.oceanprotocol.com/c/round-8/66)** as a **New Topic** in the current OceanDAO subcategory called **Round #** that you are applying for funding.
 
