@@ -12,63 +12,87 @@ Instructions:
 
 ## Part 1 - Proposal Submission (*Mandatory)
 
-Name of Project:  
+**Name of Project:**
 
-Proposal in one sentence:
+`______(>=1 words)______`
 
-Description of the project and what problem is it solving:
+**Proposal in one sentence:**
 
-Grant Deliverables: (Provide us with a check-boxed list of deliverables for the funding provided.) 
-- [ ] Grant Deliverable 1
-- [ ] Grant Deliverable 2
-- [ ] Grant Deliverable 3
-- etc...
+`______(1 sentence)______`
 
-Which category best describes your project? Pick one.
+**Description of the project and what problem is it solving:** (You can give more details in "proposal details" section farther down.)
+
+`______(1 paragraph)______`
+
+**Grant Deliverables:** (Target deliverables for the funding provided.) 
+- `__(Grant Deliverable 1)__`
+- `__(Grant Deliverable 2)__`
+- `__(Grant Deliverable 3)__`
+- ...`
+
+**Which category best describes your project?** Pick one.
   - [ ] Build / improve applications or integrations to Ocean
   - [ ] Outreach / community / spread awareness (grants don't need to be technical in nature)
   - [ ] Unleash data
   - [ ] Build / improve core Ocean software
   - [ ] Improvements to OceanDAO
 
-Which Fundamental Metric best describes your project? Pick one.
-  - [ ] Data Consume Volume
-  - [ ] Datatoken Contracts
-  - [ ] Total Value Locked
-  - [ ] Network Revenue
-  - [ ] Market WAU (Weekly market participants in Ocean Market or across all data markets)
-  - [ ] $ Proposed / $ Funded (Your project helps generate, and fund more proposals)
-  - [ ] Other. Explain…
+**What is the final product?**
 
-What is the final product?:
+`______(1-2 paragraphs)______`
 
-How does this project drive value to the “fundamental metric” (listed above) and the overall Ocean ecosystem? This is best expressed as Expected ROI, details [here](On-ROI). 
+**Here are possible ["value add" criteria](project-criteria).** A question will follow.
+1. Usage of Ocean — how well might the project drive usage of Ocean. Measure with e.g. Data Consume Volume, # assets published, [TVL](https://www.nasdaq.com/articles/what-is-total-value-locked-2021-09-29), Network Revenue, # active users, # funded projects.
+2. Viability — what is the chance of success of the project
+3. Community active-ness — how active is the team in the community
+4. Adding value to the overall community — how well does the outcome of the project add value to the Ocean community / ecosystem
 
-Funding Requested: (Amount of USD your team is requesting - see the available funding levels [here](https://github.com/oceanprotocol/oceandao/wiki#r10-update-funding-levels))
+**Question on "value add" criteria: which one or more of the criteria will your project focus on? Why do you believe your team will do well on those criteria? **
+
+`______(1-3 paragraphs)______`
+
+**Funding Requested:** (Amount of USD your team is requesting - see the available funding levels [here](https://github.com/oceanprotocol/oceandao/wiki#r10-update-funding-levels))
+
+`______(1 number)______`
 
 PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how many OCEAN will be awarded if a proposal is voted to receive a grant.
 
-Proposal Wallet Address: (must have minimum 500 OCEAN in wallet to be eligible. This wallet is where you will receive the grant amount if selected).
+**Proposal Wallet Address:** (must have minimum 500 OCEAN in wallet to be eligible. This wallet is where you will receive the grant amount if selected).
 
-Have you previously received an OceanDAO Grant (Y/N)?
+`______(Ethereum address)______`
 
-Team Website (if applicable): 
+**Have you previously received an OceanDAO Grant? If yes, please specify** what round(s) and how much was granted each round.
 
-Twitter Handle (if applicable):
+`______(Y or N; details)______`
 
-Discord Handle (if applicable):
+**Team Website** (if applicable): 
 
-Project lead Contact Email:
+`______(url)______`
 
-Country of Residence:
+**Twitter Handle** (if applicable):
+
+`______@(handle)______`
+
+**Discord Handle** (if applicable):
+
+`______@(handle)______`
+
+**Project lead email:**
+
+`______(name)@(domain)______`
+
+**Country of Residence:**
+
+`______(country)______`
 
 ## Part 2 - Team
 
 IMPORTANT: See [Criterion (4). One Project/One proposal](https://github.com/oceanprotocol/oceandao/wiki/project-criteria) on communicating "Core Team" versus "Advisor". You may be ineligible if not correctly updated.
 
+### 2.1 Core Team
+For each team member, give their name, role and background. An example is below.
 
-### Core Team
-For each team member, give their name, role and background such as the following.
+`______(>=1 paragraphs)______`
 
 **John Doe**
 - **Role:** developer, UX/UI designer
@@ -83,57 +107,110 @@ For each team member, give their name, role and background such as the following
   - Lead developer at yyy 
   - Creator of xxx.js the official JavaScript library for xxx
 
-### Advisers
-For each Advisor, give their name, role and background such as the aforementioned team formatting.
+### 2.2 Advisors
+For each Advisor, give their name, role and background. Use the same format as in "Core Team".
 
-
-
+`______(>=1 paragraphs)______`
 
 ## Part 3 - Proposal Details (*Recommended)
 
+### 3.1 Details
 
-### Project Deliverables - Category:
+**Details of the proposal:**
 
-- [ ] IF: Build / improve applications or integration to Ocean, then:
-- App will be live, at: ____ (url or app store)
-- Is your software open-source? Project can be found (with permissive license if necessary) at: github.com/___
+`______(>=1 paragraphs)______`
 
-- [ ] IF: Outreach / community, then (one or more of):
-- __ (e.g. 3) blog posts will be published at: _____ (e.g. medium.com/____)
-- A video production will be published at: _____ (e.g. youtube.com/___)
-- __ (e.g. 3) podcasts will be published at: _____ (url)
-- (or other! Surprise us, delight us:)
+### 3.2 If in Category "Build / improve applications or integration to Ocean":
 
-- [ ] IF: Unleash data , then:
-- Data will be made available on Ocean Market (or _____ market)
+**App will be live at:**
 
-- [ ] IF: Build / improve Ocean core software, then:
-- A PR will be made to these Ocean components: _______, following best practices for quality etc
-- I commit to working with Ocean core developers to merging the PR
+`______(url or app store)______`
 
-- [ ] IF: Improvements to OceanDAO, then:
-- Any improved DAO tooling will be publicly available. Work is close collaboration with OceanDAO core team.
+**Is the software open-source?** 
 
-If the project includes software:
-- Are there any mockups or designs to date? 
-- An overview of the technology stack?
+`______(Y or N)______`
 
-If the project includes community engagement: 
-- Running the campaign on social media for how many weeks?
-- Other?
+**If open-source, please specify the license. If no, please specify why not open-source. **
 
-If the project already has DataTokens published:
-- Please list all the DataToken DIDs (comma deliniated)
+`______(1-2 sentences)______`
 
-### Project Deliverables - Roadmap
+**Project software can be found at:**
 
-- Any prior work completed thus far?
-- What is the project roadmap? That is: what are key milestones, and the target date for each milestone.
-- Please include the milestone: publish an article/tutorial explaining your project as part of the grant (eg medium, etc).
-- Please include the team's future plans and intentions.
-  - Any maintenance?
-  - Foreseen or possible additions?
+`______https://github.com/(organization/repo)______`
 
-### Additional Information
-Any additional information, custom fields, or images you would like to add? For example: Any grants or fundraising to date?
+### 3.3 If in Category "Outreach / community":
+
+(Please fill in all that apply)
+
+`______(number)______` **blog posts** will be published at `______(url, e.g. medium.com/____)______`
+
+`______(number)______` **podcasts** will be published at `______(url)______`
+
+A **video production** will be published at `______(url, e.g. youtube.com/____)______`
+
+(or other! Surprise us, delight us:)
+
+### 3.4 If in Category "Unleash data":
+
+**Which Ocean-powered data market will data be published on? **
+
+`______(Ocean Market or ____)______`
+
+### 3.5 If in Category "Build / improve Ocean core software":
+
+**A Pull Request (PR) will be made to these Ocean components:**
+
+`______(e.g. Aquarius, Provider, ..)______`
+
+**We commit to working with Ocean core developers to merging the PR, following software quality best practices.**
+
+`______(Y or N)______`
+
+### 3.6 If in Category "Improvements to OceanDAO":
+
+**We commit to collaborating closely with OceanDAO core team.** `______(Y or N)______`
+
+**We commit to making publicly available any improved DAO tooling.** `______(Y or N)______`
+
+### 3.7 If the project includes software:
+
+**Are there any mockups or designs to date?** If yes, please share details / links. 
+
+`______(Y or N; details)______`
+
+**Please given an overview of the technology stack. **
+
+`______(1-4 paragraphs, ideally with images)______`
+
+### 3.8 If the project includes community engagement:
+
+**Which channels will be used? For how long?** E.g. "twitter, for 8 weeks". Other details?
+
+`______(1-3 paragraphs)______`
+
+_If the project has already published data assets:_
+
+**Here are the DIDs of the the data assets: **
+
+`______(did 1, did2, ...)______`
+
+### 3.9 Project Deliverables - Roadmap
+
+**Any prior work completed thus far? Details?**
+
+`______(Y or N; details)______`
+
+**What is the project roadmap?** That is: what are key milestones, and the target date for each milestone. Please make sure that one milestone is about publishing your results, e.g. as a medium blog post.
+
+`______(bullet points; or 1-2 paragraphs)______`
+
+**What is the team's future plans and intentions?** Is there maintenance? Possible extensions to the work?
+
+`______(bullet points; or 1-2 paragraphs)______`
+
+### 3.10 Additional Information
+
+**Any additional information** to add? E.g. custom fields or images? E.g. other grants or fundraising to date?
+
+`______(0-4 paragraphs)______`
 
