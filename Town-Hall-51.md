@@ -1,5 +1,10 @@
 OceanDAO Town Hall is every Wednesday at 4PM GMT
 
+## Recording
+
+https://us02web.zoom.us/rec/share/tg1PZkEt3Ro9sA8I8PUxk7SS-s8FkTuyofFmQnFei7SPyfS-qBF_DRiuOiYZhhMZ.l8iEvd2eLQxQ92sO?startTime=1638374038000
+
+
 ## Agenda
 
 - See DAO 51 Slides
