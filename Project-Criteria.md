@@ -4,6 +4,7 @@ Project criteria:
 1. Adds Value to the Ocean Ecosystem
 1. Aligned with Ocean mission
 1. OCEAN holding requirement
+1. One Project/One proposal.
 
 ## Details of Criteria
 
