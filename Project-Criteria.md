@@ -40,3 +40,8 @@ Note: OceanDAO used to emphasize "ROI > 1". This a useful construct from a purel
 Note: the "One Project / One Proposal" criterion has been retired. At the end of the day what matters is not how many projects you are on BUT shipping the actual project deliverables.
 
 Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page to learn how to submit updates to your project.
+
+**Criterion (4). One Project/One proposal.**
+
+- You may only submit one proposal per project in a round.
+
