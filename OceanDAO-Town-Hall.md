@@ -11,7 +11,7 @@ Future:
 
 
 
-* [Town Hall 51](Town-Hall-51) - Wed Dec 1, 2021 at 4PM GMT // 5PM CET
+
 * [Town Hall 52](Town-Hall-52) - Wed Dec 8, 2021 at 4PM GMT // 5PM CET
 * [Town Hall 53](Town-Hall-53) - Wed Dec 15, 2021 at 4PM GMT // 5PM CET
 * [Town Hall 54](Town-Hall-54) - Wed Dec 22, 2021 at 4PM GMT // 5PM CET
@@ -22,6 +22,7 @@ Future:
 
 Previous:
 
+* [Town Hall 51](Town-Hall-51) - Wed Dec 1, 2021 at 4PM GMT // 5PM CET
 * [Town Hall 50](Town-Hall-50) - Wed Nov 24, 2021 at 4PM GMT // 5PM CET
 * [Town Hall 49](Town-Hall-49) - Wed Nov 17, 2021 at 4PM GMT // 5PM CET
 * [Town Hall 48](Town-Hall-48) - Wed Nov 10, 2021 at 4PM GMT // 5PM CET
