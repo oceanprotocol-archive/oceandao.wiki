@@ -1,10 +1,10 @@
-## How to request funding via "Request" if you have won a grant.
+This page should help you navigate all aspects regarding the grants & funding process.
 
+## Important:
+- Funding requests must be completed within 2 weeks of winning a grant.
 - Funding requests are cross checked with with vote results.
 
-
-## Request a grant
-
+## Request a grant:
 
 If you have been awarded an OCEAN grant, please create an invoice using [Request](https://invoicing.request.network/) and make sure to address it to bills@oceanprotocol.com.
 
