@@ -11,6 +11,7 @@
 🦈 **[Town Halls](OceanDAO-Town-Hall)**
 🐋 **[Vote (Snapshot)](https://vote.oceanprotocol.com/)**
 🐚 **[Explore Projects (Ocean Pearl)](https://oceanpearl.io)**
+🐳
 
 
 ## What's OceanDAO?
