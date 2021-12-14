@@ -1,8 +1,8 @@
 ## Introduction
 
-Want to help but still looking for ideas on what to propose? Here's some inspiration:
- * Browse through the rest of this page, and
- * See the “Request for Proposal” ideas [in OceanDAO Forum](https://port.oceanprotocol.com/t/oceandao-request-for-proposal/268). (And if you *do* have ideas then post them there:)
+Want to help but still looking for ideas on what to propose? Here's some inspiration.
+
+Note that there are "earmarks" for specific proposal ideas, in a given round. For example, "first-class integration with Filecoin" or "new outreach team". Please refer to a round's announcement blog post to see what earmarks there are for that round. Finally, the [Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178) identifies technology earmarks related to technology.
 
 ###
 
