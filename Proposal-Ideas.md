@@ -2,7 +2,7 @@
 
 Want to help but still looking for ideas on what to propose? Here's some inspiration.
 
-Note that there are "earmarks" for specific proposal ideas, in a given round. For example, "first-class integration with Filecoin" or "new outreach team". Please refer to a round's announcement blog post to see what earmarks there are for that round. Finally, the [Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178) identifies technology earmarks related to technology.
+Note that there are "earmarks" for specific proposal ideas, in a given round. For example, "first-class integration with Filecoin" or "new outreach team". Please refer to a round's announcement blog post to see what earmarks there are for that round. 
 
 ###
 
@@ -21,14 +21,12 @@ This is lumped in with Category (2) Build / improve core Ocean software
 
 ## 2. Build / improve core Ocean software ("Core Tech Initiatives" Earmark)
 
-The best way to help improve Ocean core software is to start engaging with other core contributors on specific issues listed on [Ocean Protocol Github](https://github.com/oceanprotocol). With time, you will be positioned to take bigger leaps.
+A direct way to improve Ocean core software is to start engaging with other core contributors on issues at [Ocean  Github](https://github.com/oceanprotocol). With time, you will be positioned to take bigger leaps. Your project proposal could be to simply "help address Github issues in components x & y" and we'd be very happy with that:). Here are GitHub issues of our core repos: [Ocean Market](https://github.com/oceanprotocol/market/issues), [Provider](https://github.com/oceanprotocol/provider/issues), [Aquarius Metadata Cache](https://github.com/oceanprotocol/aquarius/issues), [ocean.js](https://github.com/oceanprotocol/ocean.js/issues), [React hooks](https://github.com/oceanprotocol/react/issues), [ocean.py](https://github.com/oceanprotocol/ocean.py/issues) 
 
-Your project proposal could be to simply "help address Github issues in components x & y" and we'd be very happy with if you did it effectively:). Here are GitHub issues of our core repos: [Ocean Market](https://github.com/oceanprotocol/market/issues), [Provider](https://github.com/oceanprotocol/provider/issues), [ocean.js](https://github.com/oceanprotocol/ocean.js/issues), [React hooks](https://github.com/oceanprotocol/react/issues), [ocean.py](https://github.com/oceanprotocol/ocean.py/issues) 
-
-Finally, an OceanDAO Working Group has earmarked funds for many specific technology contributions, at the core or higher levels. Here they are:
-- Current round: [OceanDAO Round 13 Technology Earmarks]
-- [OceanDAO Round 12 Technology Earmarks]
-- [OceanDAO Round 11 Technology Earmarks]
+Finally, the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178) has prioritized specific core tech, integrations, or applications with "earmarks" for each grants round.
+- **Current round: [Round 13 Tech Earmarks](Round-13-Tech-Earmarks)**
+- Previous: [Round 12 Tech Earmarks](Round-12-Tech-Earmarks)
+- Previous: [Round 11 Tech Earmarks](Round-11-Tech-Earmarks)
 
 ## 3. Unleash data
 
