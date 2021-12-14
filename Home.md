@@ -36,7 +36,7 @@ Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collabora
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
-| --                             | --                        | --             | --             |  --                             | -- | -- | -- |  -- |
+| --                             | --                        | --             | --             |  --                             | -- | -- |
 | [Round 13](https://port.oceanprotocol.com/c/oceandao/round-13/73)  | Jan 4, 2022 at 23:59 GMT  | Ends Jan 6, 2022 at 23:59 GMT  | Jan 6, 2022 at 23:59 GMT  | Jan 10, 2022 at 23:59 PM GMT| Jan 24, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
 
 PLEASE NOTE: 
