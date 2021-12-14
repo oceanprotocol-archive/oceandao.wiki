@@ -10,7 +10,7 @@
 🐙 **[Chat (Discord)](https://discord.com/channels/612953348487905282/776848812534398986)**
 🦈 **[Town Halls](OceanDAO-Town-Hall)**
 🐋 **[Vote (Snapshot)](https://vote.oceanprotocol.com/)**
-🐚 **[Grant Recipients](https://oceandao.notion.site/Funding-Round-Recipients-3cadee15c7c14ee2a6f1ab61de70dfc2)**
+🐚 **[Explore Projects (Ocean Pearl)](https://oceanpearl.io)**
 
 
 ## What's OceanDAO?
@@ -50,7 +50,7 @@ PLEASE NOTE:
 - Build / improve core Ocean software
 - Improvements to OceanDAO 
 
-[Here](Proposal-Ideas) are proposal ideas. [Here](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients) are DAO grant recipients (winners) to date.
+[Here](Proposal-Ideas) are proposal ideas. 
 
 
 ### Project Updates
