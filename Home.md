@@ -45,13 +45,12 @@ PLEASE NOTE:
 
 ### Grant Funding Categories:
 - Build / improve applications or integrations to Ocean
-- Outreach / community / spread awareness (grants don't need to be technical in nature)
-- Unleash data
 - Build / improve core Ocean software
+- Unleash data
+- Outreach / community / spread awareness (grants don't need to be technical in nature)
 - Improvements to OceanDAO 
 
-[Here](Proposal-Ideas) are proposal ideas. 
-
+**[Here are Proposal Ideas, per Category](Proposal-Ideas)**. Some ideas / categories are prioritized via earmarks.
 
 ### Project Updates
 
