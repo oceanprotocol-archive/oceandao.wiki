@@ -15,7 +15,7 @@
 
 ## What's OceanDAO?
 
-OceanDAO offers community grants curated by the broader community of OCEAN holders. It's key to growth and sustainability of the [Ocean Protocol](https://www.oceanprotocol.com) ecosystem as defined by the [Web3 Sustainability Loop](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e) (W3SL).
+OceanDAO offers community grants curated by the broader community of OCEAN holders. It's key to growth and sustainability of the [Ocean Protocol](https://www.oceanprotocol.com) ecosystem as defined by the [Web3 Sustainability Loop](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e).
 
 OceanDAO is a great way to get involved, by doing a project or by voting in OCEAN to help steer the future of the ecosystem.
 
