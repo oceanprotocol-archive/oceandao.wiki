@@ -140,8 +140,6 @@ Follow this [step-by-step guide](https://github.com/oceanprotocol/oceandao/wiki/
 
 ## Grant - Details
 
-### Grant Recipients:
-
 - **Amount:** In each funding round, winning projects will receive from OceanDAO, up to the maximum of OCEAN Requested if there is enough funds available to be distributed.
 - **Grantees:** Each funding round, Ocean Protocol Foundation (OPF) will define a Maximum OCEAN Requested amount. In Round 9 we are introducing a weight to “No Votes”. This means that “No Votes” will be used to calculate a “Final Score” for each proposal. Projects that receive greater than 50% Yes Votes, will then have a “Final Score” calculated by the formula: Final Score = Yes Votes - No votes. Grantees are determined by highest “Final Score”. Funds are distributed in descending order, until there are no funds remaining. Any remaining funds will be burned. 
 
@@ -151,11 +149,7 @@ Funds for OceanDAO currently come from the OPF.
 
 Learn more about the current OceanDAO grant recipients projects in the [List of OceanDAO Grant Recipients](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients). 
 
-#### Non-Grant Recipients:
-
-If you were not selected for a grant in this Funding Round, we highly encourage you to continue to stay involved in the Ocean community.  
-
-You are appreciated!  
+If you were not selected for a grant in this Funding Round, we highly encourage you to continue to stay involved in the Ocean community. You are appreciated!  
 
 ## On OceanDAO Evolution
 
