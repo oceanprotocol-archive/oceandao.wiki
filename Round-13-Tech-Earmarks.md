@@ -12,8 +12,8 @@ For v4 Data NFTs, code that fills in a more interesting image behind the tokenUr
 **First-class integration plus community engagement with data science tech communities.** Any of the following: HuggingFace, eLeuther, fastAI, OpenMined, TensorFlow, PapersWithCode, Scikit-learn, Anaconda, OpenML, Kaggle, or (any other similar - please suggest to us!). Example for scikit-learn: imagine “import sklearn.ocean”. USPs: provenance of data & compute for scientific reproducibility and GDPR, private compute on open datasets, sell algorithms and keep them private (on open data), and ultimately an “Ocean” of all datasets & algorithms (possible with incentives).
 Build comments & ratings into Ocean Market, as a smart contract extension. It should be integratable by any Ocean-powered market. Uses decentralized storage. Includes affordances to prevent spam.
 
-**Decentralized social media.** E.g. email, messaging, twitter-like, FB-like. Email web/mobile app powered by Ocean. Each "email" = a different ERC20 data asset, "send email" = "send access token", etc. Plays well with existing email protocols.
+[TBD whether R13] **Decentralized social media.** E.g. email, messaging, twitter-like, FB-like. Email web/mobile app powered by Ocean. Each "email" = a different ERC20 data asset, "send email" = "send access token", etc. Plays well with existing email protocols.
 
-**Mobile data DAO.** Install the app, auto-join a DAO, give permission to share location & other data on the phone, get tokens (big incentive to join). The DAO sells the aggregated data of its members on Ocean Market, preserving privacy via Ocean Compute-to-Data
+[TBD whether R13] **Mobile data DAO.** Install the app, auto-join a DAO, give permission to share location & other data on the phone, get tokens (big incentive to join). The DAO sells the aggregated data of its members on Ocean Market, preserving privacy via Ocean Compute-to-Data
 
 [Parent page: OceanDAO Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks)
