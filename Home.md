@@ -31,13 +31,13 @@ The **[Town Hall page](OceanDAO-Town-Hall)** has more info, including dates.
 ### Discord
 Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collaboration and discussion. 
 
-## OceanDAO Round 12
+## OceanDAO Round 13
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Max Funding Amount** | **Total Round Funding Available** | **Round Earmark** |
 | --                             | --                        | --             | --             |  --                             | -- | -- | -- |  -- |
-| [Round 12](https://port.oceanprotocol.com/c/oceandao/round-12/72)  | Dec 7, 2021 at 23:59 GMT  | Ends Dec 9, 2021 at 23:59 GMT  | Dec 9, 2021 at 23:59 GMT  | Dec 13, 2021 at 23:59 PM GMT| Dec 27, 2021 at 23:59 PM GMT | $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
+| [Round 13](https://port.oceanprotocol.com/c/oceandao/round-13/73)  | Dec 7, 2021 at 23:59 GMT  | Ends Dec 9, 2021 at 23:59 GMT  | Dec 9, 2021 at 23:59 GMT  | Dec 13, 2021 at 23:59 PM GMT| Dec 27, 2021 at 23:59 PM GMT | $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
