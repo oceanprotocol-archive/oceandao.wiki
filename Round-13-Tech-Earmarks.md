@@ -1,3 +1,5 @@
+[Parent page: OceanDAO Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks)
+
 **Enhance Ocean’s Fine-Grained Permissions to support Verifiable Credentials** (vs. just Ethereum addresses) in allowlist and denylist. The schema already allows it. This includes at the level of consuming data, and at Ocean Market level for publishing, buying, etc.
 
 **First-class integration with WebSockets as a data service.** It would include a fork of Ocean Provider, plus affordances elsewhere in the stack. First class = It should touch all the required components, e.g. Ocean Market frontend if appropriate, Provider, Aquarius, etc. May include updates to Provider, Aquarius, etc. Ultimately it should be as low friction as possible to use, without additional centralization. 
