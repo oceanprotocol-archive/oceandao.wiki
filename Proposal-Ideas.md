@@ -23,10 +23,7 @@ This is lumped in with Category (2) Build / improve core Ocean software
 
 A direct way to improve Ocean core software is to start engaging with other core contributors on issues at [Ocean  Github](https://github.com/oceanprotocol). With time, you will be positioned to take bigger leaps. Your project proposal could be to simply "help address Github issues in components x & y" and we'd be very happy with that:). Here are GitHub issues of our core repos: [Ocean Market](https://github.com/oceanprotocol/market/issues), [Provider](https://github.com/oceanprotocol/provider/issues), [Aquarius Metadata Cache](https://github.com/oceanprotocol/aquarius/issues), [ocean.js](https://github.com/oceanprotocol/ocean.js/issues), [React hooks](https://github.com/oceanprotocol/react/issues), [ocean.py](https://github.com/oceanprotocol/ocean.py/issues) 
 
-Finally, the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178) has prioritized specific core tech, integrations, or applications with "earmarks" for each grants round.
-- **Current round: [Round 13 Tech Earmarks](Round-13-Tech-Earmarks)**
-- Previous: [Round 12 Tech Earmarks](Round-12-Tech-Earmarks)
-- Previous: [Round 11 Tech Earmarks](Round-11-Tech-Earmarks)
+Finally, see [OceanDAO Tech Earmarks](OceanDAO-Tech-Earmarks) for a list of core tech, integrations, or applications that have been prioritized by the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178). They get updated each grants round.
 
 ## 3. Unleash data
 
