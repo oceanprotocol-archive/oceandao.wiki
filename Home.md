@@ -35,9 +35,9 @@ Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collabora
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
-| **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Max Funding Amount** | **Total Round Funding Available** | **Round Earmark** |
+| **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- | -- |  -- |
-| [Round 13](https://port.oceanprotocol.com/c/oceandao/round-13/73)  | Dec 7, 2021 at 23:59 GMT  | Ends Dec 9, 2021 at 23:59 GMT  | Dec 9, 2021 at 23:59 GMT  | Dec 13, 2021 at 23:59 PM GMT| Dec 27, 2021 at 23:59 PM GMT | $35,000 USD | 500,000 $OCEAN | 120,000 $OCEAN |
+| [Round 13](https://port.oceanprotocol.com/c/oceandao/round-13/73)  | Jan 4, 2022 at 23:59 GMT  | Ends Jan 6, 2022 at 23:59 GMT  | Jan 6, 2022 at 23:59 GMT  | Jan 10, 2022 at 23:59 PM GMT| Jan 24, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
@@ -94,9 +94,9 @@ As projects complete their outcomes and add value, the DAO aims to support those
 
 ### Important Links
 
-Visit the [Round 12 - Proposals Page](https://www.notion.so/oceandao/Round-12-Proposals-eb26b46ac9b74604a108049ed7892a9a) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 13 - Proposals Page](https://oceandao.notion.site/Round-13-Proposals-ce34150591c34f88b13335aa1bc8960e) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 12 - Vote Page](https://www.notion.so/oceandao/Round-12-Votes-a90a573bf815437abb37f38258d4382b) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 13 - Vote Page](https://oceandao.notion.site/Round-13-Votes-88b39ab47cee4643b900fb70f3d4bc54) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
