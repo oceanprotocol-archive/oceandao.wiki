@@ -1,5 +1,3 @@
-[Parent page: OceanDAO Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks)
-
 **Enhance Ocean’s Fine-Grained Permissions to support Verifiable Credentials** (vs. just Ethereum addresses) in allowlist and denylist. The schema already allows it. This includes at the level of consuming data, and at Ocean Market level for publishing, buying, etc.
 
 **First-class integration with WebSockets as a data service.** It would include a fork of Ocean Provider, plus affordances elsewhere in the stack. First class = It should touch all the required components, e.g. Ocean Market frontend if appropriate, Provider, Aquarius, etc. May include updates to Provider, Aquarius, etc. Ultimately it should be as low friction as possible to use, without additional centralization. 
@@ -17,3 +15,5 @@ Build comments & ratings into Ocean Market, as a smart contract extension. It sh
 **Decentralized social media.** E.g. email, messaging, twitter-like, FB-like. Email web/mobile app powered by Ocean. Each "email" = a different ERC20 data asset, "send email" = "send access token", etc. Plays well with existing email protocols.
 
 **Mobile data DAO.** Install the app, auto-join a DAO, give permission to share location & other data on the phone, get tokens (big incentive to join). The DAO sells the aggregated data of its members on Ocean Market, preserving privacy via Ocean Compute-to-Data
+
+[Parent page: OceanDAO Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks)
