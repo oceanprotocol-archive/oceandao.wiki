@@ -13,5 +13,3 @@ More phone numbers: https://tel.meet/oad-hqgw-qcg?pin=8376369875095
 ## Ocean Ecosystem Calendar
 
 You can [find all important dates inside the Ocean Ecosystem Calendar page](https://oceandao.notion.site/Ocean-Ecosystem-Calendar-4cefa1944a314128afd2ae0ea1a04eb6)
-
-[Ocean Ecosystem Calendar](https://calendar.google.com/calendar/u/1?cid=Y19uZ2xraDlzOTVqOGxzcjBwOWg5ZnAwczBvc0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
