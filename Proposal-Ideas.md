@@ -42,7 +42,7 @@ Let's elaborate on each.
 
 The idea is that you can unleash more data via integrations into other data services, such as Filecoin or Chainlink. The integration should make it easy to buy & sell access to a specific data asset as an Ocean datatoken. One good way to implement ideas below is to fork [Ocean Provider code](https://github.com/oceanprotocol/provider), make the change, and tune things for good UX. 
 
-The [OceanDAO Tech Earmarks](OceanDAO-Tech-Earmarks) (mentioned earlier) have earmarks for specific integrations to data services with lots of data.
+There are [OceanDAO Tech Earmarks](OceanDAO-Tech-Earmarks) (mentioned earlier) for specific integrations to data services like Filecoin.
 
 ## 3. Outreach / community
 
