@@ -61,18 +61,7 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-
-<u>"Unleashing Data” Project Category:</u>
-
-**[1 - New Project :fish:]**
-- **Funding Ceiling:** $3k USD
-- **Requires:** Open to All
-
-**[2 - Existing Project 🐠]**
-- **Funding Ceiling:** $10k USD
-- **Requires:** $1,000 USD of legitimate consumptions in the previous month AND the team has received less than $30,000 USD funding total.
-
-<u>All other Categories (max per team):</u>
+<u>All funding Categories (max per team):</u>
 
 **[1 - New Project :fish:]**
 - **Funding Ceiling:** $3k USD
