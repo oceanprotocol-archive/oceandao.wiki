@@ -16,7 +16,7 @@ IMPORTANT NOTE:
 * It may take 1-2 days after voting ends to fund the claiming contract.  
 * In case you need it, the OPF’s tax number is: 201729912W.  
 
-Proposals inside of Port must include **[all mandatory fields from the Proposal Template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template#part-1---proposal-submission-mandatory)**, including the details below:
+Proposals inside of Port **[must include all mandatory fields from the Proposal Template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template#part-1---proposal-submission-mandatory)**, including the details below:
 * Full Name  
 * Email address  
 * Your country  
