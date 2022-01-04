@@ -21,7 +21,7 @@ Anyone can pay for claiming the grant. However, the grant will be deposited via 
 
 ## Required Parameters
 All proposals inside of Port **[must include all mandatory fields from the Proposal Template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template#part-1---proposal-submission-mandatory)**, including the details below:
-* Team lead full Name  
+* Team lead full name  
 * Email address  
 * Your country  
 * Description of grant reason  
