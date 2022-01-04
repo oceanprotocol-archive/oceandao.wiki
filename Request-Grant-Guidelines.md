@@ -1,17 +1,17 @@
 This page should help you navigate all aspects regarding the grants & funding process.
 
 ## Key Acitvities
-**Claim Deadline**
-You must claim the grant within 2 weeks of winning.  
+**Claim Deadline**  
+You must claim the grant within 2 weeks of winning a grant.
 
 **Claim Hash**  
 You will need the [Claim Hash] found inside of the [OceanDAO Proposal Airtable](https://airtable.com/shrd5s7HSXc2vC1iC) to claim your grant.  This will be available as soon as funding is completed.
 
-**Required Parameters**
+**Required Parameters**  
 Your proposal inside Port need to provide all required parameters found below for your Claim Hash to be generated. This should be automatically provided by submitting all required fields inside of the [Proposal Template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template)
 
 **Any wallet can claim**  
-Anyone can pay for claiming the grant. The grant will be deposited via ETH mainnet to the original wallet registered in the proposal.  
+Anyone can pay for claiming the grant. However, the grant will be deposited via ETH mainnet to the original wallet registered in the proposal.  
 
 ## Claiming your grant
 1. If you have been awarded an OCEAN grant, a [ClaimHash] will be generated for your proposal that can be found inside of Airtable.  
