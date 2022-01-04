@@ -1,42 +1,28 @@
 This page should help you navigate all aspects regarding the grants & funding process.
 
 ## Important:
-- Funding requests must be completed within 2 weeks of winning a grant.
-- Funding requests are cross checked with with vote results.
+Deadline - Funding requests must be completed within 2 weeks of winning a grant.
+Any wallet can claim - Any wallet can pay for claiming the grant. The grant will be deposited via ETH mainnet to the original wallet registered in the proposal.
+Claim Hash - You will need the [Claim Hash] found inside of the [OceanDAO Proposal Airtable](https://airtable.com/shrd5s7HSXc2vC1iC) to claim your grant.
 
-## Request a grant:
+## Claiming your grant:
 
-If you have been awarded an OCEAN grant, please create an invoice using [Request](https://invoicing.request.network/) and make sure to address it to bills@oceanprotocol.com.
+1. If you have been awarded an OCEAN grant, a [ClaimHash] will be generated for your proposal that can be found inside of Airtable.
+2. You should verify that the [Claim Hash] has not yet been claimed by looking at the [TX] column inside of Airtable.
+3. You will then be required to login via a Web3 wallet (Metamask or WalletConnect) inside of our Web3 Tools portal.
+4. You will then be able to paste the [Claim Hash] and pay for the transaction to claim your grant. Please notice the important details mentioned above. 
 
-Please follow the instructions [here](https://support.request.network/getting-started-guide) to set up your Request account and create your first invoice! 
+IMPORTANT NOTE:
+* It may take 1-2 days after voting ends to fund the claiming contract.
+* In case you need it, the OPF’s tax number is: 201729912W.
 
-IMPORTANT NOTE: Allow for up to 7 days for your invoice to be paid.
-
-In case you need it, the OPF’s tax number is: 201729912W.
-
-Each grant request must include the details below:
+Proposals inside of Port must include the details below:
+* Full Name
 * Email address
-* Invoice date
 * Your country
 * Description of grant reason
 * Grant amount (OCEAN)
-* Payment details - crypto-wallet address
+* ETH Wallet address
 
-Please address the invoice to:
-
-Ocean Protocol Foundation
-
-1 Irving Place, #08-11
-
-(The Commerze @ Irving)
-
-Singapore 369546
-
-## Examples
-
-![Request 1](https://user-images.githubusercontent.com/73855248/121613083-f9913100-ca18-11eb-9291-b29962d088f3.png)
-
-------------
-
-![Request 2](https://user-images.githubusercontent.com/73855248/121613094-fe55e500-ca18-11eb-9978-a6ad2d1705fd.png)
-
+You will be able to find this page inside of [Ocean Protocol website](https://oceanprotocol.com/) and will resemble the following.
+https://user-images.githubusercontent.com/37236152/147915417-7c78c946-a728-4f57-b646-c06ed6d536fb.png
