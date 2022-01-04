@@ -25,4 +25,4 @@ Proposals inside of Port must include the details below:
 * ETH Wallet address  
 
 You will be able to find this page inside of [Ocean Protocol website](https://oceanprotocol.com/) and will resemble the following.  
-https://user-images.githubusercontent.com/37236152/147915417-7c78c946-a728-4f57-b646-c06ed6d536fb.png
+![](https://user-images.githubusercontent.com/37236152/147915417-7c78c946-a728-4f57-b646-c06ed6d536fb.png)
