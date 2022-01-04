@@ -74,6 +74,10 @@ PLEASE NOTE: The amount requested is in USD, but the amount paid is in OCEAN tok
 
 `______@(handle)______`
 
+**Project lead full name:**
+
+`______(first name)_(last name)______`
+
 **Project lead email:**
 
 `______(name)@(domain)______`
