@@ -14,7 +14,7 @@ Here is how a grant proposal becomes eligible for tech earmarks.
 
 ## Tech Earmarks per Round
 
-These earmarks have been signed off by the core tech WG.
+These earmarks have been selected by the core tech WG, via its WG meetings.
 
 Current round:
 - **[Round 14 Tech Earmarks](Round-14-Tech-Earmarks)**
