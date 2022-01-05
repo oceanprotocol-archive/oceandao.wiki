@@ -2,12 +2,15 @@ The [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487
 
 Items on the list for a round have a special earmark in that grants round. 
 
-## Core-Tech Earmark SignOff
-1. Please include the Approved Initiative inside of your grant proposal.
-2. Post to the [#core-tech WG discord](https://discord.com/channels/612953348487905282/908016816029319178) requesting approval by the WG. E.g. write "dear core-tech WG, does this proposal meet the core-tech earmark? [link to proposal]"
+## Process for a Grant Proposal
+
+Here is how a grant proposal becomes eligible for tech earmarks.
+
+1. In grant proposal form, grant proposer specifies they’re applying for core-tech earmark, and which one
+2. Proposer posts to the [#core-tech WG discord](https://discord.com/channels/612953348487905282/908016816029319178) requesting approval by the WG. E.g. write "dear core-tech WG, does this proposal meet the core-tech earmark? [link to proposal]"
 3. (Optional) feedback / discussion on channel 
 4. Within 48 h, each core tech WG member can vote a “thumbs up” or “thumbs down” to the proposer’s original discord message (step 2). 
-5. Any core tech WG member can review results and report formally “it’s a fit” or “it’s not a fit”. (Only votes by WG members are counted.) If disagreement, resolve in next WG mtg.
+5. After 48h passed, any core tech WG member will review results and report formally “it’s a fit” or “it’s not a fit”. (Only votes by WG members are counted.) If disagreement, resolve in next WG mtg.
 
 ## Tech Earmarks per Round
 
