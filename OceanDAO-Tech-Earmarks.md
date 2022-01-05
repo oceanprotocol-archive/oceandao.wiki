@@ -9,7 +9,10 @@ Items on the list for a round have a special earmark in that grants round.
 4. Within 48 h, each core tech WG member can vote a “thumbs up” or “thumbs down” to the proposer’s original discord message (step 2). 
 5. Any core tech WG member can review results and report formally “it’s a fit” or “it’s not a fit”. (Only votes by WG members are counted.) If disagreement, resolve in next WG mtg.
 
-## Approved Activities
+## Tech Earmarks per Round
+
+These earmarks have been signed off by the core tech WG.
+
 Current round:
 - **[Round 14 Tech Earmarks](Round-14-Tech-Earmarks)**
 
