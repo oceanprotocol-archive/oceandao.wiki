@@ -37,7 +37,7 @@
 **Are you applying for an [Earmark](https://github.com/oceanprotocol/oceandao/wiki#earmark-categories)?** Pick one.
   - [ ] New Project
   - [ ] New Project Outreach / community / spread awareness (grants don't need to be technical in nature)
-  - [ ] Core-Tech. Please specify which: _____________________________________
+  - [ ] Core-Tech. Please specify which [Approved Initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks): _____________________________________
   - [ ] General
 
 **What is the final product?**
