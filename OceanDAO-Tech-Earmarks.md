@@ -11,6 +11,6 @@ Current round:
 - **[Round 14 Tech Earmarks](Round-14-Tech-Earmarks)**
 
 Past rounds:
-- [Round 13 Tech Earmarks](Round-13-Tech Earmarks)
-- [Round 12 Tech Earmarks](Round-12-Tech-Earmarks)
-- [Round 11 Tech Earmarks](Round-11-Tech-Earmarks)
+- [Round 13 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-13-Tech-Earmarks)
+- [Round 12 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-12-Tech-Earmarks)
+- [Round 11 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-11-Tech-Earmarks)
