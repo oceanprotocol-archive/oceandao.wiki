@@ -51,13 +51,13 @@ PLEASE NOTE:
 - Outreach / community / spread awareness (grants don't need to be technical in nature)
 - Improvements to OceanDAO 
 
+**[Here are Proposal Ideas, per Category](Proposal-Ideas)**. Some ideas / categories are prioritized via earmarks.
+
 ### Earmark Categories:
 - New Project (No one has received a grant)
 - New Project Outreach / community / spread awareness (grants don't need to be technical in nature) (No one has received a grant)
 - Core-Tech ([Core-Tech approved initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
 - General
-
-**[Here are Proposal Ideas, per Category](Proposal-Ideas)**. Some ideas / categories are prioritized via earmarks.
 
 ### Project Updates
 
