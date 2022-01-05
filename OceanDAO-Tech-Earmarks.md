@@ -2,7 +2,7 @@ The [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487
 
 Items on the list for a round have a special earmark in that grants round. 
 
-## Process for a Grant Proposal
+## Eligibility Process
 
 Here is how a grant proposal becomes eligible for tech earmarks.
 
