@@ -56,7 +56,7 @@ PLEASE NOTE:
 ### Earmark Categories
 - New Project (No one has received a grant)
 - New Project Outreach / community / spread awareness (grants don't need to be technical in nature) (No one has received a grant)
-- Core-Tech ([Core-Tech approved initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
+- Core-Tech ([Approved Initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
 - General
 
 ### Project Updates
