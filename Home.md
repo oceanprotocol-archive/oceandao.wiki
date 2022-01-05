@@ -44,7 +44,7 @@ PLEASE NOTE:
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
 - The amount requested is in USD, but the amount paid is in OCEAN token. The conversion rate is the market price on the given Round's Proposal Due By Deadline. This determines how much OCEAN will be awarded if a proposal is voted to receive a grant. This is done automatically and updated in our [Funding Rounds Airtable](https://airtable.com/shrvk1ENKwlG8vOBL).
 
-### Grant Funding Categories:
+### Grant Funding Categories
 - Build / improve applications or integrations to Ocean
 - Build / improve core Ocean software
 - Unleash data
@@ -53,7 +53,7 @@ PLEASE NOTE:
 
 **[Here are Proposal Ideas, per Category](Proposal-Ideas)**. Some ideas / categories are prioritized via earmarks.
 
-### Earmark Categories:
+### Earmark Categories
 - New Project (No one has received a grant)
 - New Project Outreach / community / spread awareness (grants don't need to be technical in nature) (No one has received a grant)
 - Core-Tech ([Core-Tech approved initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
