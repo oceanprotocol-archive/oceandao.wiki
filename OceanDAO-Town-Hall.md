@@ -12,6 +12,7 @@ Future:
 * [Town Hall 57](Town-Hall-57) - Wed Jan 19, 2022 at 4PM GMT // 5PM CET
 * [Town Hall 58](Town-Hall-58) - Wed Jan 26, 2022 at 4PM GMT // 5PM CET
 * [Town Hall 59](Town-Hall-59) - Wed Feb 2, 2022 at 4PM GMT // 5PM CET
+* [Town Hall 60](Town-Hall-60) - Wed Feb 9, 2022 at 4PM GMT // 5PM CET
 
 Previous:
 * [Town Hall 54](Town-Hall-54) - Wed Dec 22, 2021 at 4PM GMT // 5PM CET
