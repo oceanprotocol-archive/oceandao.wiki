@@ -6,7 +6,7 @@ You can find the Town Hall [presentation slides here] - TBD
 
 ## Meeting Details
 
-OceanDAO Townhall
+OceanDAO Town Hall
 Wednesday, January 5
 Google Meet joining info
 Video call link: https://meet.google.com/geu-rifk-fbx
