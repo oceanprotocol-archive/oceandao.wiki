@@ -27,12 +27,18 @@
 - `__(Grant Deliverable 3)__`
 - ...`
 
-**Which category best describes your project?** Pick one.
+**Which [Project Category](https://github.com/oceanprotocol/oceandao/wiki#grant-funding-categories) best describes your project?** Pick one.
   - [ ] Build / improve applications or integrations to Ocean
   - [ ] Outreach / community / spread awareness (grants don't need to be technical in nature)
   - [ ] Unleash data
   - [ ] Build / improve core Ocean software
   - [ ] Improvements to OceanDAO
+
+**Are you applying for an [Earmark](https://github.com/oceanprotocol/oceandao/wiki#earmark-categories)?** Pick one.
+  - [ ] New Project
+  - [ ] New Project Outreach / community / spread awareness (grants don't need to be technical in nature)
+  - [ ] Core-Tech
+  - [ ] General
 
 **What is the final product?**
 
