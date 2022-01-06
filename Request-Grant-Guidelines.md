@@ -25,7 +25,7 @@ All proposals inside of Port **[must include all mandatory fields from the Propo
 * Email address  
 * Your country  
 * Description of grant reason  
-* Grant amount (OCEAN)  
+* Funding requested (USD)  
 * ETH Wallet address  
 
 ## Final Details
