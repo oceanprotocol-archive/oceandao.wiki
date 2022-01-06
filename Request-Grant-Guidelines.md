@@ -1,4 +1,4 @@
-## ## This page should help you navigate all aspects regarding the grants & funding process.
+## This page should help you navigate all aspects regarding the grants & funding process.
 
 ## Key Acitvities
 **Claim Deadline**  
