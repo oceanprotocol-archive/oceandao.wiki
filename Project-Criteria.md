@@ -37,11 +37,10 @@ Note: OceanDAO used to emphasize "ROI > 1". This a useful construct from a purel
 - Anyone can propose a project to OceanDAO. However, to be considered, you **must have at least 500 OCEAN** in the same Ethereum wallet as listed in your proposal by the time the proposal process ends. If selected for a grant, this will be the same wallet where you will receive your grant funding. This helps to filter towards people with a vested interest or “skin in the game” in OCEAN - that is, Ocean community members. Ocean Protocol team members will verify.
 - You need to have 500 OCEAN in specifically an ETH Wallet address (OCEAN on other blockchains will not be accepted for the 500 minimum parameter; eg BSC or Polygon are ineligible).
 
-Note: the "One Project / One Proposal" criterion has been retired. At the end of the day what matters is not how many projects you are on BUT shipping the actual project deliverables.
-
 Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page to learn how to submit updates to your project.
 
 **Criterion (4). One Project/One proposal.**
 
 - You may only submit one proposal per project in a round.
-
+- Please request greater funding if required.
+- Individual participants may be in more than 1 project at a time.
