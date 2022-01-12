@@ -38,7 +38,7 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 
 | **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 13](https://port.oceanprotocol.com/c/oceandao/round-13/73)  | Jan 4, 2022 at 23:59 GMT  | Ends Jan 6, 2022 at 23:59 GMT  | Jan 6, 2022 at 23:59 GMT  | Jan 10, 2022 at 23:59 PM GMT| Jan 24, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
+| [Round 14](https://port.oceanprotocol.com/c/oceandao/round-14/74)  | Feb 1, 2022 at 23:59 GMT  | Ends Feb 3, 2022 at 23:59 GMT  | Feb 3, 2022 at 23:59 GMT  | Feb 7, 2022 at 23:59 PM GMT| Feb 21, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
@@ -89,9 +89,9 @@ As projects complete their outcomes and add value, the DAO aims to support those
 
 ### Important Links
 
-Visit the [Round 13 - Proposals Page](https://oceandao.notion.site/Round-13-Proposals-ce34150591c34f88b13335aa1bc8960e) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 14 - Proposals Page](https://oceandao.notion.site/Round-14-Proposals-3dba9b9a0434438abec64733ec703ce9) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 13 - Vote Page](https://oceandao.notion.site/Round-13-Votes-88b39ab47cee4643b900fb70f3d4bc54) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 14 - Vote Page](https://oceandao.notion.site/Round-14-Votes-71be7a1adc4f4bacb09c67d412353a41) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
