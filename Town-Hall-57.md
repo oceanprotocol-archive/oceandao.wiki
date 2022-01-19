@@ -1,7 +1,7 @@
 OceanDAO Town Hall is every Wednesday at 4PM GMT
 
 ## Town Hall
-The recording for [this meeting can be viewed here](https://drive.google.com/file/d/1Ra_qIK1SS612HgE5xONc3nVJsKoKWR9i/view?usp=sharing).
+We only had a partial recording this week that mostly covers the Algovera Deep Share. [You can view it here](https://drive.google.com/file/d/1Ra_qIK1SS612HgE5xONc3nVJsKoKWR9i/view?usp=sharing). To get a more comprehensive view of our Town Halls, please view last week's.
 
 You can find the [Town Hall slides here](https://docs.google.com/presentation/d/11wSguR3MmOilsW82CQGP7B18ccjngLxJTiIjK4EyaUY/edit?usp=sharing)
 
