@@ -12,6 +12,8 @@ Here is how a grant proposal becomes eligible for tech earmarks.
 4. Within 48 h, each core tech WG member can vote a “thumbs up” or “thumbs down” to the proposer’s original discord message (step 2). 
 5. After 48h passed, any core tech WG member will review results and report formally “it’s a fit” or “it’s not a fit”. (Only votes by WG members are counted.) If disagreement, resolve in next WG mtg.
 
+There is a second possible way to do this: steps 2-5 get replaced by: proposer attends a core-tech WG meeting, makes the request, and there is a vote right there.
+
 ## Tech Earmarks per Round
 
 These earmarks have been selected by the core tech WG, via its WG meetings.
