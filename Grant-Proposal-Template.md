@@ -50,7 +50,7 @@
 3. Community active-ness — how active is the team in the community
 4. Adding value to the overall community — how well does the outcome of the project add value to the Ocean community / ecosystem
 
-**Question on "value add" criteria: which one or more of the criteria will your project focus on? Why do you believe your team will do well on those criteria? **
+**Question on "value add" criteria: which one or more of the criteria will your project focus on? Why do you believe your team will do well on those criteria?**
 
 `______(1-3 paragraphs)______`
 
