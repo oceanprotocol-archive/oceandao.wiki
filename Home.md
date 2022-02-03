@@ -133,7 +133,7 @@ Here are steps for a given funding round.
 ## Voting
 Follow this [step-by-step guide](https://github.com/oceanprotocol/oceandao/wiki/Voting) on the voting process and rules!
 
-## Boost your Voting Power
+### Boost your Voting Power
 In Round 14, Quadratic Voting was introduced.
 
 Quadratic Voting effectively makes voting more fair by having everyone's votes square rooted. This makes big wallets less effective, however to improve our voting experience, we can also boost voting powers for those who are willing to register themselves as voters. 
@@ -142,12 +142,16 @@ To receive your Boost, you will need to have [verified yourself via BrightID](ht
 
 You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wiki/Voting-Power-Boost).
 
+### Snapshot Integration
+- Ocean voting strategies can be found [here](https://github.com/snapshot-labs/snapshot-strategies/tree/master/src/strategies/)
+- To submit a new strategy into OceanDAO, submit a new PR and `test/scores.ts` that validates the latest OceanDAO strategy. [here](https://github.com/oceanprotocol/snapshot-strategies).
+
 ## Grant - Details
 
 - **Amount:** In each funding round, winning projects will receive from OceanDAO, up to the maximum of OCEAN Requested if there is enough funds available to be distributed.
 - **Grantees:** Each funding round, Ocean Protocol Foundation (OPF) will define a Maximum OCEAN Requested amount. In Round 9 we are introducing a weight to “No Votes”. This means that “No Votes” will be used to calculate a “Final Score” for each proposal. Projects that receive greater than 50% Yes Votes, will then have a “Final Score” calculated by the formula: Final Score = Yes Votes - No votes. Grantees are determined by highest “Final Score”. Funds are distributed in descending order, until there are no funds remaining. Any remaining funds will be burned. 
 
-Funding is conducted [Via Request](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines). If you're voted to receive a grant, submit an invoice to the OPF.
+Funding is conducted through a smart contract inside Ethereum Mainnet. You can learn [how to collect your grant here](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines).
 
 Funds for OceanDAO currently come from the OPF.
 
@@ -160,10 +164,6 @@ If you were not selected for a grant in this Funding Round, we highly encourage 
 The best practices and technology around DAOs are still evolving. OceanDAO’s strategy is to “bake slowly” — to ratchet up value-at-risk over time, to give space to learn and for technology to improve. Accordingly, the amount of funds per Funding Round may vary, and OPF reserves the right to make changes in general. The aim is: if OceanDAO creates positive value, then the funds allocated to OceanDAO will go up.
 
 You can [learn more about our Roadmap](https://blog.oceanprotocol.com/oceandao-roadmap-update-q3-2021-to-eoy-2022-c73038699a6f) and gain insights into what's ahead for OceanDAO.
-
-## Snapshot Integration
-- Ocean-Marketplace voting strategy can be found [here](https://github.com/snapshot-labs/snapshot-strategies/tree/master/src/strategies/ocean-marketplace)
-- To submit a new strategy into OceanDAO, submit a new PR and `test/scores.ts` that validates the latest OceanDAO strategy. [here](https://github.com/oceanprotocol/snapshot-strategies).
 
 ## Further resources
 
