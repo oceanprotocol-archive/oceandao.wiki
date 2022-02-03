@@ -12,5 +12,5 @@ To get verified; you will need to download the BrightId app and set up your acco
 - Click earn 400% to register to OceanDAO registry, confirm the transaction and get your boost
 Sorry for not making it clear enough, I'm aware that BrightID documentation is lacking some informations so I left the steps required to boost your votes above with some more in depth 
 
-## Receiving your Boost
+## Receive your Boost
 https://oceanprotocol.com/web3Tools
