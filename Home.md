@@ -133,7 +133,7 @@ Here are steps for a given funding round.
 ## Voting
 Follow this [step-by-step guide](https://github.com/oceanprotocol/oceandao/wiki/Voting) on the voting process and rules!
 
-## Quadratic Voting - Boosts
+## Boost your Voting Power
 In Round 14, Quadratic Voting was introduced.
 
 Quadratic Voting effectively makes voting more fair by having everyone's votes square rooted. This makes big wallets less effective, however to improve our voting experience, we can also boost voting powers for those who are willing to register themselves as voters. 
