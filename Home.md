@@ -133,6 +133,15 @@ Here are steps for a given funding round.
 ## Voting
 Follow this [step-by-step guide](https://github.com/oceanprotocol/oceandao/wiki/Voting) on the voting process and rules!
 
+## Quadratic Voting - Boosts
+In Round 14, Quadratic Voting was introduced.
+
+Quadratic Voting effectively makes voting more fair by having everyone's votes square rooted. This makes big wallets less effective, however to improve our voting experience, we can also boost voting powers for those who are willing to register themselves as voters. 
+
+To receive your Boost, you will need to have [verified yourself via BrightID](https://www.brightid.org/) and [register yourself via our web portal](https://oceanprotocol.com/web3Tools).
+
+You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wiki/Voting-Power-Boost).
+
 ## Grant - Details
 
 - **Amount:** In each funding round, winning projects will receive from OceanDAO, up to the maximum of OCEAN Requested if there is enough funds available to be distributed.
