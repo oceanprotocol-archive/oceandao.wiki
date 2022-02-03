@@ -8,15 +8,12 @@
 
 # How To Vote
 
-![](https://github.com/dcrapis/oceandao-wiki-files/blob/main/voting-oceandao-wv.png)
+![](https://github.com/dcrapis/oceandao-wiki-files/blob/main/voting-oceandao.png)
 
 Once voting begins you will see the active proposals that you can vote on.
 
 **Single Ballot:**
 - Starting in R11, all Grant Proposals will be listed in a *single voting ballot*. This means that you can use your OCEAN tokens *once* to vote Yes or No on proposals (Note: this is different from previous rounds that had one Yes/No ballot for each proposal and you could use all your ocean repeatedly on different proposals).
-
-**Weighted Ballot:**
-- You can distribute your OCEAN across different proposals in the ballot. Votes are counted according to the simple rule 1 OCEAN = 1 VOTE.
 
 **Voting:**
 - Connect your Web3 wallet containing your OCEAN tokens.
@@ -35,6 +32,8 @@ Note: the vote counts the amount of OCEAN in your wallet and OCEAN staked on Oce
 
 - At proposal deadline (the first Tuesday of every month at 23:59 pm GMT), Proposals that meet the “Project Criteria” will be migrated to the OceanDAO Voting Page.
 
+- Votes are counted using Quadratic Voting (QV): for each proposal that you vote on, your voting weight is the square root of the OCEAN you voted with. (See FAQ 1 below for more details.)
+
 - Vote with your OCEAN Tokens in your wallet or staked on Ocean Market.
 	- In order for your vote to count, you must have the OCEAN already in the non-custodial wallet you plan on voting with before the vote opens (the first Thursday of every month at 23:59 pm GMT) or staked on the Ocean Marketplace. This is so your existing OCEAN balance can be counted. Voting from exchanges is not supported.
 
@@ -44,9 +43,24 @@ Note: the vote counts the amount of OCEAN in your wallet and OCEAN staked on Oce
 
 # FAQs
 
-**1. Is there still a plan to use quadratic voting (QV) in OceanDAO?**
-- OceanDAO announced that it is working on a quadratic voting mechanism. However, this needs to be properly designed to avoid [Sybil attaks](https://en.wikipedia.org/wiki/Sybil_attack), for example by adding identity or reputation validation.
-- While quadratic voting is under development, the single-ballot with weighted voting provides a simple alternative that reduces some of the adverse impact of voters with large voting power re-using all of their votes on each proposal.
+**1. How does QV in OceanDAO work?**
+
+- Your total OCEAN allocated to a proposal is converted to VOTES using the rule `N OCEAN -> square_root(N) VOTES`. For example:
+
+| OCEAN      | VOTES |
+| ---------- | ---------- |
+| 1      | 1       |
+| 4   | 2        |
+| 9   | 3        |
+| 16   | 4        |
+
+- Then, the VOTES are summed up, and every proposal's sum of VOTES is taken to the square again. This is the voting outcome. 
+
+- You can view the simulation/example of QV (and QF, a variant of this mechanism) in Ocean provided by the Token Engineering Community in this [spreadsheet](https://docs.google.com/spreadsheets/d/1kxyfD60BZB6eKgB7VqP45_4ct0dcK5fXzKVddJZk7C4/edit#gid=0).
+
+**2. Why are we using QV and not traditional voting?**
+- QV balances "one person one vote" (democratic ideal) with "one token one vote" (skin-in-the-game).
+- QV gives voice to smaller holders and softens the impact of whale voters while still acknowledging higher skin-in-the-game.
 
 # Resources
 
