@@ -146,7 +146,7 @@ You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wik
 - Ocean voting strategies can be found [here](https://github.com/snapshot-labs/snapshot-strategies/tree/master/src/strategies/)
 - To submit a new strategy into OceanDAO, submit a new PR and `test/scores.ts` that validates the latest OceanDAO strategy. [here](https://github.com/oceanprotocol/snapshot-strategies).
 
-## Grant - Details
+## Grants
 
 - **Amount:** In each funding round, winning projects will receive from OceanDAO, up to the maximum of OCEAN Requested if there is enough funds available to be distributed.
 - **Grantees:** Each funding round, Ocean Protocol Foundation (OPF) will define a Maximum OCEAN Requested amount. In Round 9 we are introducing a weight to “No Votes”. This means that “No Votes” will be used to calculate a “Final Score” for each proposal. Projects that receive greater than 50% Yes Votes, will then have a “Final Score” calculated by the formula: Final Score = Yes Votes - No votes. Grantees are determined by highest “Final Score”. Funds are distributed in descending order, until there are no funds remaining. Any remaining funds will be burned. 
