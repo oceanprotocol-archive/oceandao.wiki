@@ -11,7 +11,7 @@ To get verified, you will need to **download the BrightId app and set up your ac
 - Connect your web3 wallet.
 - Click earn 400%
 - Scan the QR code using the BrightId mobile app and link your account.
-\nThis will link the OceanDAO app to your BrightID. As a result you will be able to see OceanDAO on your BrightID Apps page with a 'linked' mark. 
+\n\n This will link the OceanDAO app to your BrightID. As a result you will be able to see OceanDAO on your BrightID Apps page with a 'linked' mark. 
 At this point you are linked with your but not verified on the OceanDAO smart contract. This is shown by verified/unverified OceanDAO app status.
 
 - Wait a few minutes and press done.
