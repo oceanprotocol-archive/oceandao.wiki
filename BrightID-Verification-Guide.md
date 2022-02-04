@@ -13,7 +13,7 @@ To get verified, you will need to **download the BrightId app and set up your ac
 - Scan the QR code using the BrightId mobile app and link your account.
 
 This will link the OceanDAO app to your BrightID. As a result you will be able to see OceanDAO on your BrightID Apps page with a 'linked' mark. 
-At this point you are linked to BrightID but not verified on the OceanDAO smart contract. This is shown by verified/unverified OceanDAO app status.
+At this point you are linked to BrightID but not verified on the OceanDAO registry contract. This is shown by verified/unverified OceanDAO app status.
 
 
 - Wait a few minutes and press done.
