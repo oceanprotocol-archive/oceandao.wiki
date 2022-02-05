@@ -168,7 +168,7 @@ You can [learn more about our Roadmap](https://blog.oceanprotocol.com/oceandao-r
 ## Further resources
 
 * **[FAQ](FAQ)** - Frequently Asked Questions
-* **[Value-Add](Value-Add)** - Criteria for teams, on value-add to Ocean ecosystem
+* **[Value-Add](project-criteria)** - Criteria for teams, on value-add to Ocean ecosystem
 * **[Proposal Ideas](Proposal-Ideas)** - Holds many proposal ideas, including ones by the Ocean core team
 * "Introducing OceanDAO", Ocean blog, Nov 30, 2020 [[link]](https://blog.oceanprotocol.com/introducing-oceandao-efe9ed681b84)
 * "The Web3 Sustainability Loop (OceanDAO context)", Ocean blog, Sep 1, 2020, [[link]](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e)
