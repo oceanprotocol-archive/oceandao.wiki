@@ -18,4 +18,5 @@ Sorry for not making it clear enough, I'm aware that BrightID documentation is l
 - You must register for BrightID before voting begins.
 
 ## Receive your Boost
+Follow the steps below to complete your registration, and receive your voting boost.
 https://oceanprotocol.com/web3Tools
