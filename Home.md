@@ -32,13 +32,13 @@ The **[Town Hall page](OceanDAO-Town-Hall)** has more info, including dates.
 ### Discord
 Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collaboration and discussion. 
 
-## OceanDAO Round 14
+## OceanDAO Round 15
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN Due By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 14](https://port.oceanprotocol.com/c/oceandao/round-14/74)  | Feb 1, 2022 at 23:59 GMT  | Ends Feb 3, 2022 at 23:59 GMT  | Feb 3, 2022 at 23:59 GMT  | Feb 7, 2022 at 23:59 PM GMT| Feb 21, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
+| [Round 15](https://port.oceanprotocol.com/c/oceandao/round-15/75)  | Mar 1, 2022 at 23:59 GMT  | Mar Feb 3, 2022 at 23:59 GMT  | Mar 3, 2022 at 23:59 GMT  | Mar 7, 2022 at 23:59 PM GMT| Mar 21, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
@@ -141,6 +141,13 @@ Quadratic Voting effectively makes voting more fair by having everyone's votes s
 To receive your Boost, you will need to have [verified yourself via BrightID](https://www.brightid.org/) and [register yourself via our web portal](https://oceanprotocol.com/web3Tools).
 
 You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wiki/Voting-Power-Boost).
+
+## Delegate Your Voting Power
+In Round 15, Vote Delegation is being introduced.
+
+You will now be able to assign your voting power to another 0x address so others can vote for you.
+
+We are looking forward to contributors becoming delegates and continuing to champion positive outcomes inside OceanDAO.
 
 ### Snapshot Integration
 - Ocean voting strategies can be found [here](https://github.com/snapshot-labs/snapshot-strategies/tree/master/src/strategies/)
