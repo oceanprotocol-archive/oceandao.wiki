@@ -8,6 +8,10 @@
 
 **If I use C2D to train an algorithm, there’s an easy flow to re-publish it right away.** Example use case: an AI model is trained with C2D, and the model is republished with its inference as C2D in Ocean Market. Includes perhaps having its own Ocean Provider. The status quo is that user must do many intermediate steps. Note that V4 will make this easier in that V4 C2D backend will publish the asset, then do a transfer. One Q is where does the inference code reside (Web2 hosted? Web3 hosted)?
 
+**Datasets discoverable by Google dataset search**. (Details to be added by Corrie S)
+
+**In Ocean Market, approval of C2D algorithm for dataset**. (Details to be added by Robin L)
+
 **First-class integration plus community engagement with data science tech communities.** Any of the following: [HuggingFace](https://huggingface.co/), [eLeuther](https://www.eleuther.ai/), [fastAI](https://www.fast.ai/), [OpenMined](https://www.openmined.org/), [TensorFlow](https://www.tensorflow.org/) and variants, [PapersWithCode](https://paperswithcode.com/), [Scikit-learn](https://scikit-learn.org/), [Anaconda](https://www.anaconda.com/), [OpenML](https://www.openml.org/), Kaggle, or (any other similar - please suggest to us!). Example for scikit-learn: imagine “import sklearn.ocean”. USPs: provenance of data & compute for scientific reproducibility and GDPR, private compute on open datasets, sell algorithms and keep them private (on open data), and ultimately an “Ocean” of all datasets & algorithms (possible with incentives).
 
 **Build comments & ratings into Ocean Market**, as a smart contract extension. It should be integratable by any Ocean-powered market. Uses decentralized storage. Includes affordances to prevent spam.
