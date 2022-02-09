@@ -7,7 +7,7 @@ You can find the Town Hall [presentation slides here]
 ## Meeting Details
 
 OceanDAO Town Hall<br />
-Wednesday, February 23<br />
+Wednesday, Mar 2<br />
 Google Meet joining info<br />
 Video call link: https://meet.google.com/geu-rifk-fbx<br />
 Or dial: ‪(CA) +1 647-734-4867‬ PIN: ‪320 812 020‬#<br />
