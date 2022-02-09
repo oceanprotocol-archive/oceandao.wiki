@@ -8,10 +8,10 @@ The Town Hall is a videochat among community members, open to all. It’s a grea
 
 Future:
 * [Town Hall 60](Town-Hall-60) - Wed Feb 9, 2022 at 4PM GMT // 5PM CET
-* [Town Hall 70](Town-Hall-70) - Wed Feb 16, 2022 at 4PM GMT // 5PM CET
-* [Town Hall 71](Town-Hall-71) - Wed Feb 23, 2022 at 4PM GMT // 5PM CET
-* [Town Hall 72](Town-Hall-72) - Wed Mar 2, 2022 at 4PM GMT // 5PM CET
-* [Town Hall 73](Town-Hall-73) - Wed Mar 9, 2022 at 4PM GMT // 5PM CET
+* [Town Hall 61](Town-Hall-61) - Wed Feb 16, 2022 at 4PM GMT // 5PM CET
+* [Town Hall 62](Town-Hall-62) - Wed Feb 23, 2022 at 4PM GMT // 5PM CET
+* [Town Hall 63](Town-Hall-63) - Wed Mar 2, 2022 at 4PM GMT // 5PM CET
+* [Town Hall 64](Town-Hall-64) - Wed Mar 9, 2022 at 4PM GMT // 5PM CET
 
 Previous:
 * [Town Hall 59](Town-Hall-59) - Wed Feb 2, 2022 at 4PM GMT // 5PM CET
