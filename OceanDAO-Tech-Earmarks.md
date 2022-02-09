@@ -19,9 +19,10 @@ There is a second possible way to do this: steps 2-5 get replaced by: proposer a
 These earmarks have been selected by the core tech WG, via its WG meetings.
 
 Current round:
-- **[Round 14 Tech Earmarks](Round-14-Tech-Earmarks)**
+- **[Round 15 Tech Earmarks](Round-15-Tech-Earmarks)**
 
 Past rounds:
+- [Round 14 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-14-Tech-Earmarks)
 - [Round 13 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-13-Tech-Earmarks)
 - [Round 12 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-12-Tech-Earmarks)
 - [Round 11 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-11-Tech-Earmarks)
