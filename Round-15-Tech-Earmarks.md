@@ -18,6 +18,8 @@
 
 **Mobile data DAO.** Install the app, auto-join a DAO, give permission to share location & other data on the phone, get tokens (big incentive to join). The DAO sells the aggregated data of its members on Ocean Market, preserving privacy via Ocean Compute-to-Data
 
+**First-class integration of market with [Google Dataset Search](https://datasetsearch.research.google.com/).** Dataset Search is a search engine for datasets. By adding a little [structured data](https://developers.google.com/search/docs/advanced/structured-data/dataset) (JSON-LD or RDFa) to the market HTML, it will allow users outside of the Ocean ecosystem to more easily find and purchase datasets. Certain properties already exist for a DID, such as `name`, `description`, `creator`, `license`, etc. Others may be added when datasets are published such as `temporalCoverage`, `spatialCoverage`, `Tabular datasets`, etc. [Complete list of properties](https://schema.org/Dataset).
+
 **Decentralized social media.** E.g. email, messaging, twitter-like, FB-like. Email web/mobile app powered by Ocean. Each "email" = a different ERC20 data asset, "send email" = "send access token", etc. Plays well with existing email protocols. More inspiration: [Messari 2022 crypto report](https://messari.io/pdf/messari-report-crypto-theses-for-2022.pdf), "DeSo", page 111: "What happens when you combine PFPs, permanent .eth identifiers, data composability, and data marketplaces that price data packets with AI? You get a Decentralized Social Network and potential lotterylike rewards for early and viral user-generated content."
 
 ![DeSo](https://github.com/oceanprotocol/oceandao/blob/main/deso.png)
