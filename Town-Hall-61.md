@@ -4,6 +4,8 @@ OceanDAO Town Hall is every Wednesday at 4PM GMT
 
 You can find the Town Hall [presentation slides here](https://docs.google.com/presentation/d/1QM0lQJHjYWDXWhIzdX2FsCCbJVMabI4iq6NJlFoERzM/edit?usp=drive_web&ouid=104717037430042243931)
 
+You can [find the recording here](https://drive.google.com/file/d/1q1_rMZ42CiOce8UX9wjcoYFk-sGZ6SVC/view?usp=sharing)
+
 ## Meeting Details
 
 OceanDAO Town Hall<br />
