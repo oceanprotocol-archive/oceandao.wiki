@@ -11,7 +11,7 @@ Note that there are "earmarks" for specific proposal ideas, in a given round. Fo
 1. Build / improve core Ocean software
 1. Outreach / community (grants don't need to be technical in nature)
 1. Unleash data
-1. Improve Ocean DAO
+1. Improve OceanDAO
 
 For each of these funding types, there's a section below with further resources.
 
