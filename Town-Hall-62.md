@@ -1,7 +1,7 @@
 ## Key Info
 
 - Date: Wed, Feb 23, 2022<br/>
-- Time: 4pm GMT (as always)<br/>
+- Time: 4pm GMT // 5pm CET (as always)<br/>
 - Where: [This Discord Event](https://discord.gg/q56vXhCX?event=945726432561213450) <br/>
 - Slides: [here](https://docs.google.com/presentation/d/1miiuVAIihzhhrR71-RffJT3l-XVF_Hszqa9O-NPWEgE/edit#slide=id.gfa4c73f874_0_6)
  
