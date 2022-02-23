@@ -1,6 +1,6 @@
 ## Key Info
 
-- Date: Wed, Feb 23, 2022<br/>
+- Date: Wed, Mar 2, 2022<br/>
 - Time: 4pm GMT (as always)<br/>
 - Where: This Discord Event: FIXME <br/>
 - Slides: here: FIXME
