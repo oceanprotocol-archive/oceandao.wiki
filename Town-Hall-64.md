@@ -1,18 +1,10 @@
-OceanDAO Town Hall is every Wednesday at 4PM GMT
+## Key Info
 
-## Town Hall
-
-You can find the Town Hall [presentation slides here]
-
-## Meeting Details
-
-OceanDAO Town Hall<br />
-Wednesday, March 9<br />
-Google Meet joining info<br />
-Video call link: https://meet.google.com/geu-rifk-fbx<br />
-Or dial: ‪(CA) +1 647-734-4867‬ PIN: ‪320 812 020‬#<br />
-More phone numbers: https://tel.meet/geu-rifk-fbx?pin=3059884216323<br />
+- Date: Wed, Feb 23, 2022<br/>
+- Time: 4pm GMT (as always)<br/>
+- Where: This Discord Event: FIXME <br/>
+- Slides: here: FIXME
  
-## Ocean Ecosystem Calendar
+Related: The [Ocean Ecosystem Calendar page](https://oceandao.notion.site/Ocean-Ecosystem-Calendar-4cefa1944a314128afd2ae0ea1a04eb6) has all important events.
 
-You can [find all important dates inside the Ocean Ecosystem Calendar page](https://oceandao.notion.site/Ocean-Ecosystem-Calendar-4cefa1944a314128afd2ae0ea1a04eb6)
+Parent page: [Town Halls](OceanDAO-Town-Hall)
