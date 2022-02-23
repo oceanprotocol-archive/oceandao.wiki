@@ -6,12 +6,9 @@ You can find the Town Hall [presentation slides here](https://docs.google.com/pr
 
 ## Meeting Details
 
-OceanDAO Town Hall<br />
-Wednesday, February 23<br />
-Google Meet joining info<br />
-Video call link: https://meet.google.com/geu-rifk-fbx<br />
-Or dial: ‪(CA) +1 647-734-4867‬ PIN: ‪320 812 020‬#<br />
-More phone numbers: https://tel.meet/geu-rifk-fbx?pin=3059884216323<br />
+OceanDAO Town Hall<br/>
+Wednesday, February 23<br/>
+Discord event in Ocean Discord -> "Ocean Voice" channel: https://discord.gg/q56vXhCX?event=945726432561213450 <br/>
  
 ## Ocean Ecosystem Calendar
 
