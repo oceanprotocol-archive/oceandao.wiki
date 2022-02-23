@@ -1,7 +1,7 @@
 
 The Town Hall is a videochat among community members, open to all. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
 
-🚨🚨 Attn: OceanDAO Town Hall time has been moved to Discord @ 4PM GMT. It is still on Wednesdays 🚨🚨
+🚨🚨 Attn: OceanDAO Town Hall are now on Discord voice. They're still Wednesdays 4pm GMT // 5pm CET 🚨🚨
 
 
 **Town hall events:**
