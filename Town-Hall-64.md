@@ -1,7 +1,7 @@
 ## Key Info
 
 - Date: Wed, Mar 9, 2022<br/>
-- Time: 4pm GMT (as always)<br/>
+- Time: 4pm GMT // 5pm CET (as always)<br/>
 - Where: This Discord Event: FIXME <br/>
 - Slides: here: FIXME
  
