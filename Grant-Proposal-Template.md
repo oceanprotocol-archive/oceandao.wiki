@@ -5,6 +5,8 @@ To submit a proposal:
 1. Please use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals.
 2. You can also use the portal to submit deliverables and complete proposals.
 
+You can still use the method below for R15.
+
 # Method 2 - Proposal Template & Port
 In case you have any troubles with the portal, please use the old method detailed below.
 
