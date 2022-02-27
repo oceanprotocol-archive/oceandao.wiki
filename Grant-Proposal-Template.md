@@ -1,11 +1,11 @@
-# Proposal Portal - Alpha Release  
+# Alpha Release - Proposal Portal
 In Round 15 we have launched a portal for participants to manage their own proposal. Please use the following steps. 
 
 To submit a proposal:
 1. Please use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals.
 2. You can also use the portal to submit deliverables and complete proposals.
 
-# Previous Method - Proposal Template - Instructions
+# Previous Method - Proposal Template
 In case you have any troubles with the portal, please use the old method detailed below.
 
 1. Fill out the template below.
