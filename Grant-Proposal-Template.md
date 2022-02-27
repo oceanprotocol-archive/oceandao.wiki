@@ -1,5 +1,12 @@
+# Proposal Portal - Alpha Release  
+In Round 15 we have launched a portal for participants to manage their own proposal.  
+After Round 15 we will eliminate the grant proposal template.  
 
-# Instructions
+From now on:
+1. Please use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals.
+2. You can also use the portal to submit deliverables and complete proposals.
+
+# Previous Method - Proposal Template Instructions
 1. Fill out the template below.
 2. Projects must meet the "**[Project Submission Criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria)**".
 3. Submit the Proposal on **[OceanDAO Port Forum](https://port.oceanprotocol.com/c/round-8/66)** as a **New Topic** in the current OceanDAO subcategory called **Round #** that you are applying for funding.
