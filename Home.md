@@ -119,8 +119,8 @@ Here are steps for a given funding round.
 
 ### Steps for Projects - Details
 
-1. Post a proposal following [this template](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template), to [Ocean Discourse](https://port.oceanprotocol.com/c/oceandao/56).
-1. Answer questions in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) and [OceanDAO Town Halls](OceanDAO-Town-Hall).
+1. Use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals. If you run into problems, you can use the [previous method to submit a proposal](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template).
+1. Answer questions in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) and [OceanDAO Town Halls](OceanDAO-Town-Hall) to engage with the community.
 1. Receive grant, if voted a winner.
 1. Do the project. Doing well here helps future funding requests.
 
@@ -145,7 +145,7 @@ You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wik
 ## Delegate Your Voting Power
 In Round 15, Vote Delegation is being introduced.
 
-You will now be able to assign your voting power to another 0x address so others can vote for you.
+You are now be able to [assign your voting power to another 0x address](https://blog.oceanprotocol.com/oceandao-voting-improvements-qv-delegation-multi-chain-c393afc7f5e6) so others can vote for you.
 
 We are looking forward to contributors becoming delegates and continuing to champion positive outcomes inside OceanDAO.
 
