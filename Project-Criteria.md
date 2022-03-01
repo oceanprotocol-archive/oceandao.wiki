@@ -17,10 +17,10 @@ When proposing a project, these are the three criteria to keep in consideration:
 **Criterion (1). Adds Value to the Ocean Ecosystem.**
 
 _"Value add" criteria_ (ways that a team might add value):
-1. _Usage of Ocean_ — how well might the project drive usage of Ocean?
-1. _Viability_ — what is the chance of success of the project?
-1. _Community active-ness_ — how active is the team in the community?
-1. _Adding value to the community_ — how well does the outcome of the project add value to the overall Ocean community / ecosystem?
+* a. _Usage of Ocean_ — how well might the project drive usage of Ocean?
+* b. _Viability_ — what is the chance of success of the project?
+* c. _Community active-ness_ — how active is the team in the community?
+* d. _Adding value to the community_ — how well does the outcome of the project add value to the overall Ocean community / ecosystem?
 
 This is a short list, on purpose. It balances tech & viability, with community.
 
