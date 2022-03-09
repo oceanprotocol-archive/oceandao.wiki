@@ -67,6 +67,9 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
+In Round 16, the maximum funding projects apply for will be $20,000 USD.  
+The Veteran Funding Tier is therefore being removed.
+
 <u>All funding Categories (max per team):</u>
 
 **[1 - New Project :fish:]**
@@ -82,10 +85,6 @@ As projects complete their outcomes and add value, the DAO aims to support those
 **[3 - Experienced Project :dolphin:]**
 - **Funding Ceiling:** $20k USD
 - **Requires:** You have completed 2 or more grants.
-
-**[4 - Veteran Project :whale2:]**
-- **Funding Ceiling:** $35k USD
-- **Requires:** You have completed 5 or more grants.
 
 ### Important Links
 
