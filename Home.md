@@ -118,10 +118,10 @@ Here are steps for a given funding round.
 
 ### Steps for Projects - Details
 
-1. Use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals. If you run into problems, you can use the [previous method to submit a proposal](https://github.com/oceanprotocol/oceandao/wiki/Grant-Proposal-Template).
-1. Answer questions in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) and [OceanDAO Town Halls](OceanDAO-Town-Hall) to engage with the community.
-1. Receive grant, if voted a winner.
-1. Do the project. Doing well here helps future funding requests.
+1. Use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals.
+1. Answer questions in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) and [OceanDAO Town Halls](OceanDAO-Town-Hall) to engage with the community and receive voting support.
+1. If voted a winner, [claim grant](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines).
+1. Complete the project, and apply for greater funding.
 
 ### Steps for Community Curators - Details
 
