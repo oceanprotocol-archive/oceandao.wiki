@@ -1,7 +1,7 @@
 ## Key Info
 
 - Date: Wed, Mar 30, 2022<br/>
-- Time: 4pm GMT // 5pm CET (as always)<br/>
+- Time: 5pm Berlin (as always)<br/>
 - Where: [Ocean Discord "events voice" channel](https://discord.com/channels/612953348487905282/940292477632532531)
 - Slides: here: FIXME
  
