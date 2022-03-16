@@ -1,6 +1,6 @@
 ## Tech Earmarks: Current Round
 
-**[Round 16 Tech Earmarks](Round-16-Tech-Earmarks)**
+HERE: **[Round 16 Tech Earmarks](Round-16-Tech-Earmarks)**
 
 Items on the list for a round have a special earmark in that grants round. 
 
