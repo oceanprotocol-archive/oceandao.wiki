@@ -1,4 +1,6 @@
-The [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178) has prioritized these this core tech, integrations, or applications. 
+## Current Tech Earmarks
+
+**[Round 16 Tech Earmarks](Round-16-Tech-Earmarks)**
 
 Items on the list for a round have a special earmark in that grants round. 
 
@@ -14,15 +16,14 @@ Here is how a grant proposal becomes eligible for tech earmarks.
 
 There is a second possible way to do this: steps 2-5 get replaced by: proposer attends a regular weekly core-tech WG meeting (with minimum reasonable quorum), makes the request, and there is a vote right there.
 
-## Tech Earmarks per Round
+## Tech Earmark Creation
 
-These earmarks have been selected by the core tech WG, via its WG meetings.
+The earmarks list is maintained by the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178).
 
-Current round:
-- **[Round 15 Tech Earmarks](Round-15-Tech-Earmarks)**
+## Tech Earmarks - Previous Rounds
 
-Past rounds:
-- [Round 14 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-14-Tech-Earmarks)
-- [Round 13 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-13-Tech-Earmarks)
-- [Round 12 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-12-Tech-Earmarks)
-- [Round 11 Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/Round-11-Tech-Earmarks)
+- [Round 15 Tech Earmarks](Round-15-Tech-Earmarks)
+- [Round 14 Tech Earmarks](Round-14-Tech-Earmarks)
+- [Round 13 Tech Earmarks](Round-13-Tech-Earmarks)
+- [Round 12 Tech Earmarks](Round-12-Tech-Earmarks)
+- [Round 11 Tech Earmarks](Round-11-Tech-Earmarks)
