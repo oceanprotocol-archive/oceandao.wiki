@@ -2,8 +2,6 @@
 
 HERE: **[Round 16 Tech Earmarks](Round-16-Tech-Earmarks)**
 
-Items on the list for a round have a special earmark in that grants round. 
-
 ## Grant Proposal Eligibility Process
 
 Here is how a grant proposal becomes eligible for tech earmarks.
