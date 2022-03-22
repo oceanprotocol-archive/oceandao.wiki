@@ -4,11 +4,11 @@ The Town Hall is a videochat among community members, open to all. It’s a grea
 **Town hall events:**
 
 Future:
-* [Town Hall 65](Town-Hall-65) - Wed Mar 16, 2022 at 5pm Berlin time 
 * [Town Hall 66](Town-Hall-66) - Wed Mar 23, 2022 at 5pm Berlin time 
 * [Town Hall 67](Town-Hall-67) - Wed Mar 30, 2022 at 5pm Berlin time 
 
 Previous:
+* [Town Hall 65](Town-Hall-65) - Wed Mar 16, 2022 at 5pm Berlin time 
 * [Town Hall 64](Town-Hall-64) - Wed Mar 9, 2022 at 4PM GMT // 5PM CET
 * [Town Hall 63](Town-Hall-63) - Wed Mar 2, 2022 at 4PM GMT // 5PM CET
 * [Town Hall 62](Town-Hall-62) - Wed Feb 23, 2022 at 4PM GMT // 5PM CET
