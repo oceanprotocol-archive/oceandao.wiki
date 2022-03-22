@@ -1,6 +1,6 @@
 ## Key Info
 
-- Date: Wed, Mar 16, 2022<br/>
+- Date: Wed, Mar 16, 2022
 - Time: 4PM UTC
 - Where: [Ocean Discord "events voice" channel](https://discord.com/channels/612953348487905282/940292477632532531)
 - Slides: [here](https://docs.google.com/presentation/d/1fYWVw-aR01ky5YfuCguK4ncq8znga3zd4R4WBMhJsSY/edit?usp=sharing)
