@@ -1,5 +1,5 @@
 
-The Town Hall is a videochat among community members, open to all. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
+The Town Hall is a discord voice event among community members, open to all. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
 
 **Town hall events:**
 
