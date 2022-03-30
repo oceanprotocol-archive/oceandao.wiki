@@ -1,7 +1,7 @@
 
 The Town Hall is a discord voice event among community members, open to all. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
 
-**Town hall events:**
+***Town hall events:**
 
 Future:
 * [Town Hall 68](Town-Hall-68) - Wed Apr  6, 2022 at 3PM UTC // 17:00h CET
