@@ -1,7 +1,7 @@
 ## Key Info
 
 - Date: Wed, Apr 6, 2022
-- Time: 3PM UTC // 17:00h CET
+- Time: 3PM UTC // 5PM CEST
 - Where: [Ocean Discord "events voice" channel](https://discord.com/channels/612953348487905282/940292477632532531)
 - Slides: here: FIXME
  
