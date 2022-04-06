@@ -4,9 +4,10 @@ The Town Hall is a discord voice event among community members, open to all. Itâ
 **Town hall events:**
 
 Future:
-* [Town Hall 68](Town-Hall-68) - Wed Apr  6, 2022 at 3PM UTC // 5PM CEST
+* [Town Hall 69](Town-Hall-68) - Wed Apr  6, 2022 at 3PM UTC
 
 Previous:
+* [Town Hall 68](Town-Hall-68) - Wed Apr  6, 2022 at 3PM UTC
 * [Town Hall 67](Town-Hall-67) - Wed Mar 30, 2022 at 5PM CEST
 * [Town Hall 66](Town-Hall-66) - Wed Mar 23, 2022 at 5PM CET
 * [Town Hall 65](Town-Hall-65) - Wed Mar 16, 2022 at 5PM CET
