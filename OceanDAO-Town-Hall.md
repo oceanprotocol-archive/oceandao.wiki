@@ -1,7 +1,7 @@
 
 The Town Hall is a discord voice event among community members. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
 
-Also learn about all the latest news and updates in OceanDAO land, including Working Groups, Grantees, new features and budget allocation. 
+Also learn about the latest news and updates in OceanDAO land, including Working Groups, Grantees, new features and budget allocation. 
 
 It's weekly and open for everyone.
 
