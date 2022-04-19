@@ -54,8 +54,9 @@ PLEASE NOTE:
 **[Here are Proposal Ideas, per Category](Proposal-Ideas)**. Some ideas / categories are prioritized via earmarks.
 
 ### Earmark Categories
-- New Project (No one has received a grant)
-- New Project Outreach / community / spread awareness (grants don't need to be technical in nature) (No one has received a grant)
+- New Project (1st time proposal - No one has received a grant)
+- New Project "Outreach / community / spread awareness" (grants don't need to be technical in nature) (1st time - No one has received a grant)
+- 2nd/3rd Time (projects with 2nd and 3rd time proposal, allowing to scale before competing with accomplished projects)
 - Core-Tech ([Approved Initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
 - General
 
