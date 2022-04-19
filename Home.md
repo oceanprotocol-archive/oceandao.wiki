@@ -68,7 +68,7 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-In Round 16, the maximum funding projects apply for will be $20,000 USD.  
+In Round 17, the maximum funding projects apply for will be $20,000 USD.  
 The Veteran Funding Tier is therefore being removed.
 
 <u>All funding Categories (max per team):</u>
@@ -120,7 +120,9 @@ Here are steps for a given funding round.
 ### Steps for Projects
 
 1. Use [seed.oceandao.org](https://seed.oceandao.org/) to create projects and submit proposals.
-1. Answer questions in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) and [OceanDAO Town Halls](OceanDAO-Town-Hall) to engage with the community and receive voting support.
+1. If you have questions regarding your proposal, come ask our guides: [OceanDAO Discord PGWG](https://discord.gg/uvyQFWGBn8)
+1. Hot tip: by setting a significantly lower "minimum USD requested", you increase your chances for partial funding massively
+1. Get active in [OceanDAO Discord](https://discord.gg/uvyQFWGBn8), talk about your project and join [OceanDAO Town Halls](OceanDAO-Town-Hall) to engage with the community and receive voting support.
 1. If voted a winner, [claim grant](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines).
 1. Complete the project by submitting your accomplished deliverables in port. If accepted, apply for greater funding.
 
