@@ -89,9 +89,9 @@ The Veteran Funding Tier is therefore being removed.
 
 ### Important Links
 
-Visit the [Round 16 - Proposals Page](https://oceandao.notion.site/Round-16-Proposals-b85ed6cf5cda4b67839451848602f9a9) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 17 - Proposals Page](https://oceandao.notion.site/Round-17-Proposals-537b88e6e13e41508090ad8be8b7cf1f) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 16 - Vote Page](https://oceandao.notion.site/Round-16-Votes-d7aa2f3678d34dcda87b878bce228ff8) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 17 - Vote Page](https://oceandao.notion.site/Round-17-Votes-43c5d1ed2461427ba47d1e9d3f5a66ee) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
