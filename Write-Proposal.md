@@ -1,10 +1,10 @@
 In Round 16 we migrated users to use our new seed portal so participants can manage their own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
-1. Create your OceanDAO Project: describe what you want to accomplish down the road.
-2. Only Precondition: 500 OCEAN in your wallet to show your commitment.
-3. Once your Project is up (free of charge): create your first Proposal.
-4. Your Proposal should: explain the first steps on your road, with first deliverables.
-5. Get vocal: talk about your proposal, try to find as many yes-votes as possible.
-6. If a winner, complete your Proposal: submit your deliverables, have them confirmed.
-7. If confirmed: think of what to build next, what budget to request, and write your next Proposal in Portal.
+**1. Create your OceanDAO Project:** describe what you want to accomplish down the road.
+**2. Hints:** 500 OCEAN in your wallet are a precondition; A lower "Min USD Requested" amount increases chances of funding.
+**3. Once your Project is up (free of charge):** create your first Proposal.
+**4. Your Proposal should:** explain the first steps on your road, with first deliverables.
+**5. Get vocal:** talk about your proposal, try to find as many yes-votes as possible.
+**6. If you win, complete your Proposal:** submit your deliverables, have them confirmed.
+**7. If confirmed:** think of what to build next, what budget to request, and write your next Proposal in Portal.
