@@ -10,3 +10,7 @@ b. A lower "Min USD Requested" amount increases chances of funding.
 5. **Get vocal:** talk about your proposal, try to find as many yes-votes as possible.
 6. **If you win, complete your Proposal:** submit your deliverables, have them confirmed.
 7. **If confirmed:** think of what to build next, what budget to request, and write your next Proposal in Portal.
+
+--
+
+Main page: [OceanDAO wiki page](https://github.com/oceanprotocol/oceandao/wiki)
