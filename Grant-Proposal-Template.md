@@ -6,6 +6,6 @@ Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
 2. Only Precondition: 500 OCEAN in your wallet to show your commitment.
 3. Once your Project is up (free of charge): create your first Proposal.
 4. Your Proposal should: explain the first steps on your road, with first deliverables.
-5. Complete Proposals, submit successful deliverables
-6. Think about the next steps you want to take, and what budget you need. 
-7. Return to https://seed.oceandao.org/ and write your next proposal.
+5. Complete your Proposal: submit your deliverables, have them confirmed.
+6. Think about the next steps: what to build next, what budget to request?
+7. Return to https://seed.oceandao.org/ and write your next Proposal.
