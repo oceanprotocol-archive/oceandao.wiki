@@ -1,4 +1,3 @@
-# Method 1 - Alpha Release - Proposal Portal:
 In Round 16 we migrated users to use our new seed portal so participants can manage their own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
