@@ -1,7 +1,7 @@
 In Round 16 we migrated applicants to our new [seed portal](https://seed.oceandao.org/) so you can manage your own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
-1. **Create your OceanDAO Project:** describe what you want to accomplish down the road.
+1. **Create your OceanDAO Project:** connect your #web3 wallet and describe what you want to accomplish down the road.
 2. **Hints:**  
 a. 500 OCEAN in your wallet are a precondition, nothing is charged.  
 b. A lower "Min USD Requested" amount increases chances of funding.  
