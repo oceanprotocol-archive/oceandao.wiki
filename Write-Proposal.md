@@ -1,4 +1,4 @@
-In Round 16 we migrated users to use our new seed portal so participants can manage their own proposals. 
+In Round 16 we migrated applicants to our new seed portal so you can manage your own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
 1. **Create your OceanDAO Project:** describe what you want to accomplish down the road.
