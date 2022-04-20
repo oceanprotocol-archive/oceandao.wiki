@@ -1,7 +1,11 @@
-# Method 1 - Alpha Release - Proposal Portal
-In Round 16 we are migrating users to use the portal so participants can manage their own proposals. 
+# Method 1 - Alpha Release - Proposal Portal:
+In Round 16 we migrated users to use our new seed portal so participants can manage their own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
-1. Create Projects
-2. Submit Proposals
-3. Complete Proposals
+1. Create your OceanDAO Project: describe what you want to accomplish down the road.
+2. Only Precondition: 500 OCEAN in your wallet to show your commitment.
+3. Once your Project is up (free of charge): create your first Proposal.
+4. Your Proposal should: explain the first steps on your road, with first deliverables.
+5. Complete Proposals, submit successful deliverables
+6. Think about the next steps you want to take, and what budget you need. 
+7. Return to https://seed.oceandao.org/ and write your next proposal.
