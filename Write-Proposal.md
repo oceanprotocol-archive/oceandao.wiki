@@ -18,6 +18,7 @@ b. A lower "Min USD Requested" amount increases chances of funding.
 <br>
 Happy writing! <br>
 Your OceanDAO Team  
-  
+<br>
+<br>
 
 Parent page: [OceanDAO wiki page](https://github.com/oceanprotocol/oceandao/wiki)
