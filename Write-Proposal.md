@@ -5,7 +5,7 @@ first you might want to make sure your project idea meets our [project criteria]
 In Round 16 we migrated applicants to our new [seed portal](https://seed.oceandao.org/) so you can manage your own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
-1. **Create your OceanDAO Project:** connect your wallet and describe what you want to accomplish with Ocean Protocol
+1. **Create your OceanDAO Project:** connect your wallet and describe what you want to accomplish
 2. **Hints:**  
 a. 500 OCEAN in your wallet are a precondition, nothing is charged <br>
 b. A lower "Min USD Requested" amount increases chances of funding  
