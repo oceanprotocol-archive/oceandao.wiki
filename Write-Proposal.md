@@ -15,7 +15,7 @@ b. A lower "Min USD Requested" amount increases chances of funding.
 6. **If you win, complete your Proposal:** submit your deliverables through seed portal, have them confirmed.
 7. **If confirmed:** think of what to build next, what budget to request, and write your next Proposal in seed portal.
 
-Happy writing!
+Happy writing! <br>
 Your OceanDAO Team
 
 
