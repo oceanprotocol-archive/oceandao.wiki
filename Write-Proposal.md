@@ -1,8 +1,8 @@
 Hi there,
 
-first you might want to make sure your project idea meets our [project criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria)
+first you might want to make sure your project idea meets our [project criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria).
 
-In Round 16 we migrated applicants to our new [seed portal](https://seed.oceandao.org/) so you can manage your own proposals. 
+Recently, we migrated applicants to our new [seed portal](https://seed.oceandao.org/) so you can manage your own proposals. 
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
 1. **Create your OceanDAO Project:** connect your wallet and describe what you want to accomplish
