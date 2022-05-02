@@ -16,7 +16,7 @@ b. A lower "Min USD Requested" amount increases chances of funding.
 7. **If confirmed:** think of what to build next, what budget to request, and write your next Proposal in seed portal.
 
 Happy writing!
-Your OceanDAO Team
+- Your OceanDAO Team
 
 
 Parent page: [OceanDAO wiki page](https://github.com/oceanprotocol/oceandao/wiki)
