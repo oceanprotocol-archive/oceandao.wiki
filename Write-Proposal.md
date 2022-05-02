@@ -1,7 +1,6 @@
 In Round 16 we migrated applicants to our new [seed portal](https://seed.oceandao.org/) so you can manage your own proposals. 
 
-First of all:
-**Make sure your project idea meets our criteria:** [OceanDAO project criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria)
+First you might want to make sure your project idea meets our criteria:** [OceanDAO project criteria](https://github.com/oceanprotocol/oceandao/wiki/project-criteria)
 
 Please use [seed.oceandao.org](https://seed.oceandao.org/) to:
 1. **Create your OceanDAO Project:** connect your wallet and describe what you want to accomplish down the road.
