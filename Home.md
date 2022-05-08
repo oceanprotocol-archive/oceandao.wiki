@@ -138,7 +138,7 @@ Follow this [step-by-step guide](https://github.com/oceanprotocol/oceandao/wiki/
 ### Multi Chain!
 OceanDAO grants supports assets on multiple chains for voting. 
 
-Whether you have Ocean or ETH Mainnet, Polygon, or BSC, your voting power is calculated across all separate chains when voting on Snapshot.
+Whether you have Ocean on ETH Mainnet, Polygon, or BSC, your voting power is calculated across all separate chains when voting on Snapshot.
 
 ### Boost your Voting Power
 In Round 14, Quadratic Voting was introduced.
