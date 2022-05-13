@@ -32,13 +32,13 @@ The **[Town Hall page](OceanDAO-Town-Hall)** has more info, including dates.
 ### Discord
 Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collaboration and discussion. 
 
-## OceanDAO Round 17
+## OceanDAO Round 18
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 17](https://port.oceanprotocol.com/c/oceandao/round-17/78)  | May 3, 2022 at 23:59 GMT  | May 5, 2022 at 23:59 GMT  | May 5, 2022 at 23:59 GMT  | May 9, 2022 at 23:59 PM GMT| May 23, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
+| [Round 17](https://port.oceanprotocol.com/c/oceandao/round-17/78)  | June 7, 2022 at 23:59 GMT  | June 9, 2022 at 23:59 GMT  | June 9, 2022 at 23:59 GMT  | June 13, 2022 at 23:59 PM GMT| June 27, 2022 at 23:59 PM GMT | 200,000 $OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
@@ -68,7 +68,7 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-In Round 17, the maximum funding projects apply for will be $20,000 USD.  
+In Round 18, the maximum funding projects apply for will be $20,000 USD.  
 The Veteran Funding Tier is therefore being removed.
 
 <u>All funding Categories (max per team):</u>
@@ -89,9 +89,9 @@ The Veteran Funding Tier is therefore being removed.
 
 ### Important Links
 
-Visit the [Round 17 - Proposals Page](https://oceandao.notion.site/Round-17-Proposals-537b88e6e13e41508090ad8be8b7cf1f) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 18 - Proposals Page](https://www.notion.so/oceandao/Round-18-Proposals-b38e2362cd7e41f7ba3db965ed668d5a) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 17 - Vote Page](https://oceandao.notion.site/Round-17-Votes-43c5d1ed2461427ba47d1e9d3f5a66ee) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 18 - Vote Page](https://www.notion.so/oceandao/Round-18-Votes-6bd81781fd9f4e87831cc1126111364e) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
