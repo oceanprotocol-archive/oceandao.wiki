@@ -11,9 +11,9 @@ Future:
 * [Town Hall 77](Town-Hall-77) - Wed Jun  8, 2022 at 3PM UTC
 * [Town Hall 76](Town-Hall-76) - Wed Jun  1, 2022 at 3PM UTC
 * [Town Hall 75](Town-Hall-75) - Wed May 25, 2022 at 3PM UTC
-* [Town Hall 74](Town-Hall-74) - Wed May 18, 2022 at 3PM UTC
 
 Previous:
+* [Town Hall 74](Town-Hall-74) - Wed May 18, 2022 at 3PM UTC
 * [Town Hall 73](Town-Hall-73) - Wed May 11, 2022 at 3PM UTC
 * [Town Hall 72](Town-Hall-72) - Wed May  4, 2022 at 3PM UTC
 * [Town Hall 71](Town-Hall-71) - Wed Apr  27, 2022 at 3PM UTC
