@@ -1,6 +1,6 @@
 ## Tech Earmarks: Current Round
 
-HERE: **[Round 17 Tech Earmarks](Round-17-Tech-Earmarks)**
+HERE: **[Round 18 Tech Earmarks](Round-18-Tech-Earmarks)**
 
 ## Grant Proposal Eligibility Process
 
