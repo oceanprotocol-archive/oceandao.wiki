@@ -35,7 +35,7 @@ Note: OceanDAO used to emphasize "ROI > 1". This a useful construct from a purel
 **Criterion (3). OCEAN Holding Requirement.**
 
 - Anyone can propose a project to OceanDAO. However, to be considered, you **must have at least 500 OCEAN** in the same Ethereum wallet as listed in your proposal by the time the proposal process ends. If selected for a grant, this will be the same wallet where you will receive your grant funding. This helps to filter towards people with a vested interest or “skin in the game” in OCEAN - that is, Ocean community members. Ocean Protocol team members will verify.
-- You need to have 500 OCEAN in specifically an ETH Wallet address (OCEAN on other blockchains will not be accepted for the 500 minimum parameter; eg BSC or Polygon are ineligible).
+- You need to have 500 OCEAN total across ETH, BSC, or Polygon. We add up the amounts across networks, to verify your eligibility.
 
 Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page to learn how to submit updates to your project.
 
