@@ -40,7 +40,6 @@ The following are _not_ tributes, because of prior work:
 - Ideally: there should be no additional centralization. Practically: using some centralized components that will be decentralized over time is ok too. Eg use arweave's gateway. That is, it's ok for trustless (run it yourself) or convenient (use the one run by OPF or other), but not forcing to have both up front (eg via proxy re-encryption). Just like Ocean Provider. 
 - The final judgment call of whether a given specs are met is made by members of Ocean core team. Backend: Trent or Alex. Frontend: Trent or Alex or Matthias or Mihai. Populate: Trent or Alex. 
 - It’s only considered “entered” if (a) the “implemented” from above is done, including PR/fork, and (b) an email is sent to trent@oceanprotocol.com saying “entered”. 
-- Bounty per network = full one-month budget core tech earmarks (26/200 of $100K or 200K OCEAN).  ¼ for Backend, ¼ for Frontend, ½ for Populate Ocean Market. Backend & Frontend are lotsa work, but the real value will only comes when Populate is done. 
 
 # Budgeting
 
