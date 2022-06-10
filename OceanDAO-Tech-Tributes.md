@@ -21,10 +21,12 @@ Open tributes:
 - TheGraph - populate - $15K 
 - Arweave - BE - $5K
 - Arweave - FE - $5K
+
+_TBD_ whether tributes:
 - Arweave - populate - $15K 
 - Filecoin - populate - $15K 
 
-The following are _not_ tributes, because of prior work:
+_Not_ tributes, because of prior work:
 - Filecoin - BE
 - Filecoin - FE
 
