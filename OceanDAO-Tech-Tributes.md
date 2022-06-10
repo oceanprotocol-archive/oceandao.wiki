@@ -24,7 +24,7 @@ Open tributes:
 - Arweave - BE - $5K
 - Arweave - FE - $5K
 
-_TBD_ whether tributes. But likely "no" because low payoff (lotsa encrypted data, little metadata) for high effort (Petabytes of data). 
+_TBD_ whether tributes. Likely "no" because low payoff (lotsa encrypted data, little metadata) for high effort (Petabytes of data). 
 - Arweave - populate - $15K 
 - Filecoin - populate - $15K 
 
