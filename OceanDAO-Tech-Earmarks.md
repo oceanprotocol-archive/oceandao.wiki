@@ -24,7 +24,7 @@ Steps 2-5 get replaced by: proposer attends a regular weekly core-tech WG meetin
 
 The earmarks list is maintained by the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178).
 
-## Tech Earmarks - Previous & Future Rounds
+## Tech Earmarks - Past Rounds
 
 - [Round 18 Tech Earmarks](Round-18-Tech-Earmarks)
 - [Round 17 Tech Earmarks](Round-17-Tech-Earmarks)
