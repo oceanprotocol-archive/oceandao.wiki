@@ -1,6 +1,10 @@
-## Tech Earmarks: Current Round
+## Tech Earmarks
 
-HERE: **[Round 18 Tech Earmarks](Round-18-Tech-Earmarks)**
+The mission of [Core Tech WG](https://docs.google.com/document/d/1ouW4oxKEgyaBeiZew4bd9HFwbNUiwReK0A2Ww7jmAik/edit#) is: to steward community initiatives towards high-impact technical outcomes. This includes identifying high-priority tech projects (e.g. earmarks), find teams to work on them, and help shepherd those projects to completion.
+
+This page (and its child pages) is dedicated to the earmarks process.
+
+We had earmarks for R11, R12, ..., R18. Details are below. Starting in R19, we are trying out [OceanDAO Tech Tributes](OceanDAO-Tech-Tributes) towards serving the WG's mission.
 
 ## Grant Proposal Eligibility Process
 
@@ -22,9 +26,6 @@ The earmarks list is maintained by the [OceanDAO Core Tech Working Group](https:
 
 ## Tech Earmarks - Previous & Future Rounds
 
-- [Round 21 Tech Earmarks](Round-21-Tech-Earmarks)
-- [Round 20 Tech Earmarks](Round-20-Tech-Earmarks)
-- [Round 19 Tech Earmarks](Round-19-Tech-Earmarks)
 - [Round 18 Tech Earmarks](Round-18-Tech-Earmarks)
 - [Round 17 Tech Earmarks](Round-17-Tech-Earmarks)
 - [Round 16 Tech Earmarks](Round-16-Tech-Earmarks)
