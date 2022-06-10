@@ -4,7 +4,8 @@ The mission of [Core Tech WG](https://docs.google.com/document/d/1ouW4oxKEgyaBei
 
 This page (and its child pages) is dedicated to the earmarks process.
 
-We had earmarks for R11, R12, ..., R18. Details are below. Starting in R19, we are trying out [OceanDAO Tech Tributes](OceanDAO-Tech-Tributes) towards serving the WG's mission.
+- For R11-R18, we had earmarks. Details are below. 
+- For R19-, we have [OceanDAO Tech Tributes](OceanDAO-Tech-Tributes).
 
 ## Grant Proposal Eligibility Process
 
