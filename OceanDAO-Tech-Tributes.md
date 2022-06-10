@@ -4,7 +4,9 @@ The mission of [Core Tech WG](https://docs.google.com/document/d/1ouW4oxKEgyaBei
 
 One approach is [Tech Earmarks](OceanDAO-Tech-Earmarks) to give "air cover" in grants. In grants, funds are awarded up-front for the promise of future work. We did that for R11-R18.
 
-"Tributes" is another approach, where funds are awarded upon *completion* of a well-defined target. It's a bounty: whoever completes the milestone first - including signoff - gets the award. This may be a single individual, a single team, or several teams collaborating to get the award. We use "tribute" not "bounty" to avoid confusion with other Ocean programs.
+"Tributes" is another approach, where funds are awarded upon *completion* of a well-defined target. It's a bounty: whoever completes the milestone first - including signoff - gets the award. This may be a single individual, a single team, or several teams collaborating to get the award. 
+
+We use "tribute" not "bounty" to avoid confusion with other Ocean programs.
 
 This page is dedicated to the "Tech Tributes" process. 
 
