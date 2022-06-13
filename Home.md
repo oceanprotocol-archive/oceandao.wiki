@@ -57,7 +57,7 @@ PLEASE NOTE:
 - New Project (1st time proposal - nobody received a grant yet)
 - New Project "Outreach/Community" (grants don't need to be technical in nature) (1st time - nobody received a grant)
 - 2nd/3rd Time (projects with 2nd & 3rd time proposals, protected to mature before competing with big projects)
-- Core-Tech ([Approved Initiatives](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
+- Core Tech ([Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
 - General
 
 ### Project Updates
