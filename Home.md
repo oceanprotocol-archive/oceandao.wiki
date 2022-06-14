@@ -38,7 +38,7 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 18](https://port.oceanprotocol.com/c/oceandao/round-18/79)  | June 7, 2022 at 23:59 GMT  | June 9, 2022 at 23:59 GMT  | June 9, 2022 at 23:59 GMT  | June 13, 2022 at 23:59 GMT| June 27, 2022 at 23:59 GMT | 200,000 OCEAN or 100,000 USD worth of OCEAN (whatever's larger in USD) |
+| [Round 18](https://port.oceanprotocol.com/c/oceandao/round-19/79)  | July 5, 2022 at 23:59 GMT  | July 7, 2022 at 23:59 GMT  | July 7, 2022 at 23:59 GMT  | July 11, 2022 at 23:59 GMT| July 25, 2022 at 23:59 GMT | 200,000 OCEAN or 100,000 USD worth of OCEAN (whatever's larger in USD) |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
@@ -68,7 +68,7 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### [R12 Update] Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-In Round 18, the maximum funding projects apply for will be $20,000 USD.  
+In Round 19, the maximum funding projects apply for will be $20,000 USD.  
 The Veteran Funding Tier is therefore being removed.
 
 <u>All funding Categories (max per team):</u>
