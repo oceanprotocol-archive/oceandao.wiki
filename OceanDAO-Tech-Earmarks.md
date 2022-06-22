@@ -4,6 +4,8 @@ The mission of [Core Tech WG](https://docs.google.com/document/d/1ouW4oxKEgyaBei
 
 This page (and its child pages) is dedicated to the earmarks process.
 
+Earmarks per round: [19](Round-19-Tech-Earmarks), [18](Round-18-Tech-Earmarks), [17](Round-17-Tech-Earmarks), [16](Round-16-Tech-Earmarks), [15](Round-15-Tech-Earmarks), [14](Round-14-Tech-Earmarks), [13](Round-13-Tech-Earmarks), [12](Round-12-Tech-Earmarks), [11](Round-11-Tech-Earmarks)
+
 ## Grant Proposal Eligibility Process
 
 There are two approaches for a grant proposal becomes eligible for tech earmarks.
@@ -22,14 +24,4 @@ Steps 2-5 get replaced by: proposer attends a regular weekly core-tech WG meetin
 
 The earmarks list is maintained by the [OceanDAO Core Tech Working Group](https://discord.com/channels/612953348487905282/908016816029319178).
 
-## Tech Earmarks - Past Rounds
 
-- [Round 19 Tech Earmarks](Round-19-Tech-Earmarks)
-- [Round 18 Tech Earmarks](Round-18-Tech-Earmarks)
-- [Round 17 Tech Earmarks](Round-17-Tech-Earmarks)
-- [Round 16 Tech Earmarks](Round-16-Tech-Earmarks)
-- [Round 15 Tech Earmarks](Round-15-Tech-Earmarks)
-- [Round 14 Tech Earmarks](Round-14-Tech-Earmarks)
-- [Round 13 Tech Earmarks](Round-13-Tech-Earmarks)
-- [Round 12 Tech Earmarks](Round-12-Tech-Earmarks)
-- [Round 11 Tech Earmarks](Round-11-Tech-Earmarks)
