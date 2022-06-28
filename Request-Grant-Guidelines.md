@@ -2,7 +2,7 @@
 
 ## Key Acitvities
 **Claim Deadline**  
-You must claim the grant within 2 weeks of winning a grant.
+You must claim the grant within 3 weeks of winning a grant.
 
 **Signed Hash**  
 You will need the [Signed Hash] found inside of the [OceanDAO Proposal Airtable](https://airtable.com/shrd5s7HSXc2vC1iC) to claim your grant.  This will be available as soon as funding is completed.
