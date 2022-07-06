@@ -2,5 +2,5 @@ If you would like to support OceanDAO by improving our sybil-protection, and boo
 
 1. [Download BrightID App](https://www.brightid.org/)
 2. [Join one of their 5min verification calls](https://meet.brightid.org/#)
-3. Connect your voting Ocean Wallet to BrightID [here](https://oceanprotocol.com/web3Tools)
-4. Congrats! You can now vote with 400% (power) of your OCEAN holdings!
+3. [Connect your voting Ocean Wallet to BrightID](https://oceanprotocol.com/web3Tools)
+4. Congrats! You can now vote with 400% (power) of your own OCEAN holdings!
