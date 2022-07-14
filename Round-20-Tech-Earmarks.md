@@ -1,6 +1,6 @@
 ([Parent page: OceanDAO Tech Earmarks](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Tech-Earmarks))
 
-**First-class integration with Filecoin or Arweave (Web3 storage).** [Here's the (WIP) spec](https://github.com/oceanprotocol/decentralized_storage_backend/issues/1). Note: OceanDAO is covering this for R20; [Ocean Shipyard](https://oceanprotocol.com/shipyard) will be the vehicle to fund this when specs are further developed.
+**First-class integration with Filecoin or Arweave (Web3 storage).** Here's the WIP specs: [Baseline - decentralized backend storage](https://github.com/oceanprotocol/decentralized_storage_backend/issues/1), [Filecoin](https://github.com/oceanprotocol/decentralized_storage_backend/issues/2), [Arweave](https://github.com/oceanprotocol/decentralized_storage_backend/issues/3). Note: OceanDAO is covering this for R20; [Ocean Shipyard](https://oceanprotocol.com/shipyard) will be the vehicle to fund this when specs are further developed.
 
 **First-class integration with Chainlink or TheGraph (Web3 streaming data).** What follows is a placeholder guideline; after R20 and when the spec is written, then [Ocean Shipyard](https://oceanprotocol.com/shipyard) will be the vehicle to fund this. 
 - Integration includes both publishing and consuming. “Publishing” means a data stream is wrapped as an Ocean data NFT. It does not need to include storing the asset itself; that can be done from the network’s existing GUIs. “Consuming” means that the consumer can access the data   feed, or compute against a data feed. 
