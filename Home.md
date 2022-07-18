@@ -80,12 +80,12 @@ The Veteran Funding Tier is therefore being removed.
 - **Benefits:** Earmarked. Receive feedback during application process. Introduced to related projects.
 
 **[2 - Existing Project 🐠]**
-- **Funding Ceiling:** $10k USD
+- **Funding Ceiling:** $7,5k USD
 - **Requires:** You have completed 1 or more grants.
 - **Benefits:** Same as above. Receive promotion via Newsletter, Twitter, and other channels.
 
 **[3 - Experienced Project :dolphin:]**
-- **Funding Ceiling:** $20k USD
+- **Funding Ceiling:** $15k USD
 - **Requires:** You have completed 2 or more grants.
 
 ### Important Links
