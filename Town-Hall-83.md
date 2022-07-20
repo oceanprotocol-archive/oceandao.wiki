@@ -1,6 +1,6 @@
 ## Key Info
 
-- Date: Wed, July 19, 2022
+- Date: Wed, July 20, 2022
 - Time: 3PM UTC // 5PM CEST
 - Where: [Ocean Discord "events voice" channel](https://discord.com/channels/612953348487905282/940292477632532531)
 - 🎥: [Town Hall Recording] (pending)
