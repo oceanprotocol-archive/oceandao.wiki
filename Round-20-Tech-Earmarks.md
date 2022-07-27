@@ -36,4 +36,6 @@
 
 **Decentralized social media.** E.g. email, messaging, twitter-like, FB-like. Email web/mobile app powered by Ocean. Each "email" = a different ERC20 data asset, "send email" = "send access token", etc. Plays well with existing email protocols. More inspiration: [Messari 2022 crypto report](https://messari.io/pdf/messari-report-crypto-theses-for-2022.pdf), "DeSo", page 111: "What happens when you combine PFPs, permanent .eth identifiers, data composability, and data marketplaces that price data packets with AI? You get a Decentralized Social Network and potential lotterylike rewards for early and viral user-generated content."
 
+**Bootstrap & maintain community market
+
 Note: if you would like to influence lists for future rounds, then please come join the Core Tech WG. [Here's the discord.](https://discord.gg/dJU7x76f)
