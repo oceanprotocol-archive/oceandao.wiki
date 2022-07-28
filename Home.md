@@ -66,10 +66,10 @@ PLEASE NOTE:
 If you have previously received a grant **you must submit a Project Update to be eligible for a new round** of funding.
 Please Visit and view overall standings at [Project Standings](https://oceandao.notion.site/Project-Standing-a26be0e2054e4927ab5ab8e7bde8558f) page.
 
-### [R12 Update] Funding Tiers
+### Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-In Round 19, the maximum funding projects apply for will be $20,000 USD.  
+In Round 20, the maximum funding projects apply for will be $15,000 USD.  
 The Veteran Funding Tier is therefore being removed.
 
 <u>All funding Categories (max per team):</u>
@@ -90,9 +90,9 @@ The Veteran Funding Tier is therefore being removed.
 
 ### Important Links
 
-Visit the [Round 19 - Proposals Page](https://www.notion.so/oceandao/Round-19-Proposals-4424aac3828b46c18f1a1418cf24a895) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 20 - Proposals Page](https://www.notion.so/oceandao/Round-20-Proposals-84e364450a854fa9bccf58870f2db35e) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 19 - Vote Page](https://www.notion.so/oceandao/Round-19-Votes-009c970abe254053b892862057b6c29e) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 20 - Vote Page](https://www.notion.so/oceandao/Round-20-Votes-3f797fdb9a5c4ee3a23d274105bea02e) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
