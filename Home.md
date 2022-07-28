@@ -142,8 +142,6 @@ OceanDAO grants supports assets on multiple chains for voting.
 Whether you have Ocean on ETH Mainnet, Polygon, or BSC, your voting power is calculated across all separate chains when voting on Snapshot.
 
 ### Boost your Voting Power
-In Round 14, Quadratic Voting was introduced.
-
 Quadratic Voting effectively makes voting more fair by having everyone's votes square rooted. This makes big wallets less effective, however to improve our voting experience, we can also boost voting powers for those who are willing to register themselves as voters. 
 
 To receive your Boost, you will need to have [verified yourself via BrightID](https://www.brightid.org/) and [register yourself via our web portal](https://oceanprotocol.com/web3Tools).
@@ -151,8 +149,6 @@ To receive your Boost, you will need to have [verified yourself via BrightID](ht
 You can [learn more about it here](https://github.com/oceanprotocol/oceandao/wiki/Voting-Power-Boost).
 
 ## Delegate Your Voting Power
-In Round 15, Vote Delegation is being introduced.
-
 You are now be able to [assign your voting power to another 0x address](https://blog.oceanprotocol.com/oceandao-voting-improvements-qv-delegation-multi-chain-c393afc7f5e6) so others can vote for you.
 
 We are looking forward to contributors becoming delegates and continuing to champion positive outcomes inside OceanDAO.
@@ -164,7 +160,7 @@ We are looking forward to contributors becoming delegates and continuing to cham
 ## Grants
 
 - **Amount:** In each funding round, winning projects will receive from OceanDAO, up to the maximum of OCEAN Requested if there is enough funds available to be distributed.
-- **Grantees:** Each funding round, Ocean Protocol Foundation (OPF) will define a Maximum OCEAN Requested amount. In Round 9 we are introducing a weight to “No Votes”. This means that “No Votes” will be used to calculate a “Final Score” for each proposal. Projects that receive greater than 50% Yes Votes, will then have a “Final Score” calculated by the formula: Final Score = Yes Votes - No votes. Grantees are determined by highest “Final Score”. Funds are distributed in descending order, until there are no funds remaining. Any remaining funds will be burned. 
+- **Grantees:** Each funding round, Ocean Protocol Foundation (OPF) will define a Maximum OCEAN Requested amount. In addition, we apply a weight to “No Votes”. This means that “No Votes” will be used to calculate a “Final Score” for each proposal. Projects that receive greater than 50% Yes Votes, will then have a “Final Score” calculated by the formula: Final Score = Yes Votes - No votes. Grantees are determined by highest “Final Score”. Funds are distributed in descending order, until there are no funds remaining. Any remaining funds will be burned. 
 
 Funding is conducted through a smart contract inside Ethereum Mainnet. You can learn [how to collect your grant here](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines).
 
