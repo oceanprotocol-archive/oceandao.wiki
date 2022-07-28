@@ -91,9 +91,9 @@ The Veteran Funding Tier is therefore being removed.
 ### Lifetime Funding Cap
 As we grow as a DAO, we understand the need for free resources, available to new projects coming in. While it was the intention from day one to kickstart many Ocean Ecosystem builder projects for them to reach profitability / self-sustainability at some point, we saw that veteran projects, highly appreciated and forming the core of many of our initiatives, have digested the vast majority of said resources, in part from significant voting power on their end. 
 
-To balance this, we introduce a lifetime cap of 100,000 USD funding, from OceanDAO and Shipyard combined, regarding both "teams" and "projects". If you are close to or already have surpassed this cap, kindly look into further funding sources, from 3rd party (pre-)seed rounds, your own utility token or applying to Shipyard. 
+To balance this, we introduce a lifetime cap of 100,000 USD funding, from OceanDAO and Shipyard combined, regarding both "teams" and "projects". If you surpassed this cap already, kindly look into further funding sources, from 3rd party (pre-)seed rounds, your own utility token or applying to Shipyard, and lean on us for support or making the right connections.
 
-If you are close to hitting this limit, contemplate early on the options given above. 2 key builders, more Ocean infrastructure then working for profit, namely: OceanPearl and Ambassadors, are excluded from this limit. 
+If you are close to hitting this cap, please contemplate early on the options given above. 2 key builders, more Ocean infrastructure then working for profit, namely: OceanPearl and Ambassadors, are excluded from this limit. 
 
 ### Important Links
 
