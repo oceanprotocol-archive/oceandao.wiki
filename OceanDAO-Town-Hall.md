@@ -8,9 +8,11 @@ It's weekly and open for everyone.
 **Town hall events:**
 
 Future:
-* [Town Hall 85](Town-Hall-85) - Wed Aug   3, 2022 at 3PM UTC
+* [Town Hall 87](Town-Hall-87) - Wed Aug   17, 2022 at 3PM UTC
+* [Town Hall 86](Town-Hall-86) - Wed Aug   10, 2022 at 3PM UTC
 
 Previous:
+* [Town Hall 85](Town-Hall-85) - Wed Aug   3, 2022 at 3PM UTC
 * [Town Hall 84](Town-Hall-84) - Wed Jul  27, 2022 at 3PM UTC
 * [Town Hall 83](Town-Hall-83) - Wed Jul  20, 2022 at 3PM UTC
 * [Town Hall 82](Town-Hall-82) - Wed Jul  13, 2022 at 3PM UTC
