@@ -97,9 +97,9 @@ If you are close to hitting this cap, please contemplate early on the options gi
 
 ### Important Links
 
-Visit the [Round 20 - Proposals Page](https://www.notion.so/oceandao/Round-20-Proposals-84e364450a854fa9bccf58870f2db35e) for an overview of the funding round, including all proposals submitted.
+Visit the [Round 21 - Proposals Page](https://oceandao.notion.site/Round-21-Proposals-97ba8fa5a1bc4d62b504ac3ffbc921fc) for an overview of the funding round, including all proposals submitted.
 
-Or you can visit the [Round 20 - Vote Page](https://www.notion.so/oceandao/Round-20-Votes-3f797fdb9a5c4ee3a23d274105bea02e) for a full breakdown of Votes and Grants.
+Or you can visit the [Round 21 - Vote Page](https://oceandao.notion.site/Round-21-Votes-20d81ad5702545e0b7e4642c9d65661b) for a full breakdown of Votes and Grants.
 
 To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.site/OceanDAO-Calendar-4cefa1944a314128afd2ae0ea1a04eb6).
 
