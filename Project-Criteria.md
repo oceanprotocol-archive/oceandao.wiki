@@ -46,6 +46,6 @@ Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e
 - Please request greater funding if required.
 - Individual participants may be in more than 1 project at a time.
 
-**Criterion (5). Exclusion Criteria.***
+**Criterion (5). Exclusion Criteria.**
 
-- OceanDAO Grants has deep rooted values in decentralization, borderless organizations, human freedoms and rights. If you are located in one of the following regions, you may unfortunately be excluded from participating: China, Myanmar, Russia.
+- OceanDAO Grants has deep rooted values in decentralization, borderless organizations, human freedoms, and rights. If you are located in one of the following regions, you may unfortunately be excluded from participating: China, Myanmar, Russia.
