@@ -5,6 +5,7 @@ Project criteria:
 1. Aligned with Ocean mission
 1. OCEAN holding requirement
 1. One Project/One proposal.
+1. Grant exclusion criteria.
 
 ## Details of Criteria
 
@@ -44,3 +45,7 @@ Visit the [Project Standing](https://www.notion.so/Project-Standing-a26be0e2054e
 - You may only submit one proposal per project in a round.
 - Please request greater funding if required.
 - Individual participants may be in more than 1 project at a time.
+
+**Criterion (5). Exclusion Criteria.***
+
+- OceanDAO Grants is inclusive of human freedoms and rights. If you are located in one of the following regions, you may be excluded from participating: China, Myanmar, Russia.
