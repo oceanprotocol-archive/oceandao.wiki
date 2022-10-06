@@ -33,13 +33,13 @@ The **[Town Hall page](OceanDAO-Town-Hall)** has more info, including dates.
 ### Discord
 Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collaboration and discussion. 
 
-## OceanDAO Round 21
+## OceanDAO Round 22
 
 OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | 2 Day Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 21](https://port.oceanprotocol.com/c/oceandao/round-21/82)  | Sep 6, 2022 at 23:59 GMT  | Sep 8, 2022 at 23:59 GMT  | Sep 8, 2022 at 23:59 GMT  | Sep 12, 2022 at 23:59 GMT| Sep 26, 2022 at 23:59 GMT | 75,000 USD worth of OCEAN |
+| [Round 21](https://port.oceanprotocol.com/c/oceandao/round-22/83)  | Oct 4, 2022 at 23:59 GMT  | Oct 6, 2022 at 23:59 GMT  | Oct 6, 2022 at 23:59 GMT  | Oct 10, 2022 at 23:59 GMT| Oct 24, 2022 at 23:59 GMT | 65,000 USD worth of OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
