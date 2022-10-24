@@ -39,7 +39,7 @@ OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESD
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
-| [Round 22](https://port.oceanprotocol.com/c/oceandao/round-22/83)  | Nov 1, 2022 at 23:59 GMT  | Dec 8, 2022 at 23:59 GMT  | Dec 8, 2022 at 23:59 GMT  | Dec 12, 2022 at 23:59 GMT| Dec 26, 2022 at 23:59 GMT | 55,000 USD worth of OCEAN |
+| [Round 23](https://port.oceanprotocol.com/c/oceandao/round-22/83)  | Nov 1, 2022 at 23:59 GMT  | Dec 8, 2022 at 23:59 GMT  | Dec 8, 2022 at 23:59 GMT  | Dec 12, 2022 at 23:59 GMT| Dec 26, 2022 at 23:59 GMT | 55,000 USD worth of OCEAN |
 
 PLEASE NOTE: 
 - Grants and funding requests must be completed within 2 weeks of winning a grant. 
