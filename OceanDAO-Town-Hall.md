@@ -8,7 +8,7 @@ It's weekly and open for everyone.
 **Town hall events:**
 
 Future:
-* Town Hall 98 - Wed Nov 2 2022 at 3PM UTC
+* [Town Hall 98](Town-Hall-98) - Wed Nov 2 2022 at 3PM UTC
 
 Previous:
 * Town Hall 97 - Wed Oct 26 2022 at 3PM UTC
