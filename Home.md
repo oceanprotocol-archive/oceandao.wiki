@@ -15,11 +15,11 @@
 🐳
 
 
-## What's OceanDAO?
+## What's OceanDAO Grants?
 
-OceanDAO offers community grants curated by the broader community of OCEAN holders. It's key to growth and sustainability of the [Ocean Protocol](https://www.oceanprotocol.com) ecosystem as defined by the [Web3 Sustainability Loop](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e).
+These are grants to the Ocean community, curated by the community. 
 
-OceanDAO is a great way to get involved, by doing a project or by voting in OCEAN to help steer the future of the ecosystem.
+Update: OceanDAO grants are winding down, to be superseded by a more decentralized & automated approach. R23 (Nov 2022) is the final round. [Here are details](https://blog.oceanprotocol.com/oceandao-is-going-fully-decentralized-and-autonomous-cb4b725e0360). 
 
 
 ## Discussion
@@ -35,7 +35,7 @@ Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collabora
 
 ## OceanDAO Round 23
 
-OceanDAO Funding Rounds happen every month and deadline is now **THE FIRST TUESDAY OF EVERY MONTH**.  
+Round 23 is the final round of OceanDAO Grants.
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
