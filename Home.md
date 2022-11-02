@@ -9,7 +9,7 @@
 🐠 **[View Proposals (Port)](https://port.oceanprotocol.com/c/oceandao/)**
 🐙 **[Chat (Discord)](https://discord.com/channels/612953348487905282/776848812534398986)**
 🦈 **[Town Halls](OceanDAO-Town-Hall)**
-🏄‍♂️ **[400% Voting Power Boost](Voting-Boost)**
+🏄‍♂️ **[Voting Boost](Voting-Boost)**
 🐋 **[Vote (Snapshot)](https://vote.oceanprotocol.com/)**
 🐚 **[Explore Projects (Ocean Pearl)](https://oceanpearl.io)**
 🐳
@@ -19,7 +19,7 @@
 
 These are grants to the Ocean community, curated by the community. 
 
-Update: OceanDAO grants are winding down, to be superseded by a more decentralized & automated approach. R23 (Nov 2022) is the final round. [Here are details](https://blog.oceanprotocol.com/oceandao-is-going-fully-decentralized-and-autonomous-cb4b725e0360). 
+Update: OceanDAO Grants are winding down, to be superseded by a more decentralized & automated approach to OceanDAO. R23 (Nov 2022) is the final round. [Here are details](https://blog.oceanprotocol.com/oceandao-is-going-fully-decentralized-and-autonomous-cb4b725e0360). 
 
 
 ## Discussion
@@ -69,8 +69,6 @@ Please Visit and view overall standings at [Project Standings](https://oceandao.
 ### Funding Tiers
 As projects complete their outcomes and add value, the DAO aims to support those teams to scale their work (and therefore funding).
 
-In Round 20, the maximum funding projects apply for will be $15,000 USD.  
-The Veteran Funding Tier is therefore being removed.
 
 <u>All funding Categories (max per team):</u>
 
@@ -105,7 +103,6 @@ To learn about important dates, visit our [DAOCalendar](https://oceandao.notion.
 
 To understand Funding Rounds & Grants history, you can view our [Future and Previous Rounds Page](https://oceandao.notion.site/Funding-Round-Recipients-3cadee15c7c14ee2a6f1ab61de70dfc2).
 
-You can view our [Public Roadmap](https://blog.oceanprotocol.com/oceandao-roadmap-update-q3-2021-to-eoy-2022-c73038699a6f) to follow the goals of each Funding Round.
 
 ## Project Submission Criteria
 
@@ -171,27 +168,15 @@ We are looking forward to contributors becoming delegates and continuing to cham
 
 Funding is conducted through a smart contract inside Ethereum Mainnet. You can learn [how to collect your grant here](https://github.com/oceanprotocol/oceandao/wiki/Request-Grant-Guidelines).
 
-Funds for OceanDAO currently come from the OPF.
+Funds for OceanDAO comes from Ocean Protocol Foundation.
 
 Learn more about the current OceanDAO grant recipients projects in the [List of OceanDAO Grant Recipients](https://github.com/oceanprotocol/oceandao/wiki/OceanDAO-Grant-Recipients). 
 
 If you were not selected for a grant in this Funding Round, we highly encourage you to continue to stay involved in the Ocean community. You are appreciated!  
 
-## On OceanDAO Evolution
-
-The best practices and technology around DAOs are still evolving. OceanDAO’s strategy is to “bake slowly” — to ratchet up value-at-risk over time, to give space to learn and for technology to improve. Accordingly, the amount of funds per Funding Round may vary, and OPF reserves the right to make changes in general. The aim is: if OceanDAO creates positive value, then the funds allocated to OceanDAO will go up.
-
-You can [learn more about our Roadmap](https://blog.oceanprotocol.com/oceandao-roadmap-update-q3-2021-to-eoy-2022-c73038699a6f) and gain insights into what's ahead for OceanDAO.
 
 ## Further resources
 
 * **[FAQ](FAQ)** - Frequently Asked Questions
 * **[Value-Add](project-criteria)** - Criteria for teams, on value-add to Ocean ecosystem
 * **[Proposal Ideas](Proposal-Ideas)** - Holds many proposal ideas, including ones by the Ocean core team
-* "Introducing OceanDAO", Ocean blog, Nov 30, 2020 [[link]](https://blog.oceanprotocol.com/introducing-oceandao-efe9ed681b84)
-* "The Web3 Sustainability Loop (OceanDAO context)", Ocean blog, Sep 1, 2020, [[link]](https://blog.oceanprotocol.com/the-web3-sustainability-loop-b2a4097a36e)
-
-
-## What's This Wiki?
-
-It has the links and up-to-date information you need, to participate as a project team member or as a community curator. Being a wiki enables rapid update cycles, changeable by everyone to improve it.
