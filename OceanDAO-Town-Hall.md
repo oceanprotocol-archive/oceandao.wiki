@@ -1,4 +1,4 @@
-OceanDAO Grants has wound down. We retain content for posterity.
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
 
 ----
 
