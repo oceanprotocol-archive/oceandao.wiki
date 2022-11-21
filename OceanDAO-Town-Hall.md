@@ -1,16 +1,12 @@
+OceanDAO Grants has wound down. We retain content for posterity.
 
-The Town Hall is a discord voice event among community members. It’s a great place to get to know the community. Here you can ask questions, share proposal feedback, and more.
+----
 
-Also learn about the latest news and updates in OceanDAO land, including Working Groups, Grantees, new features and budget allocation. 
+The Town Hall was a discord voice event among community members, to get to know the community; to can ask questions, share proposal feedback; to learn about the latest news and updates in OceanDAO land, including Working Groups, Grantees, new features and budget allocation. It's weekly and open for everyone.
 
-It's weekly and open for everyone.
+**Past Town hall events:**
 
-**Town hall events:**
-
-Future:
 * [Town Hall 98](Town-Hall-98) - Wed Nov 2 2022 at 3PM UTC
-
-Previous:
 * Town Hall 97 - Wed Oct 26 2022 at 3PM UTC
 * Town Hall 96 - Wed Oct 19 2022 at 3PM UTC
 * Town Hall 95 - Wed Oct 12 2022 at 3PM UTC
