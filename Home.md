@@ -45,7 +45,7 @@ Join the [OceanDAO Discord](https://discord.gg/uvyQFWGBn8) for ongoing collabora
 
 ## OceanDAO Round 23
 
-Round 23 is the final round of OceanDAO Grants.
+Round 23 was the final round of OceanDAO Grants.
 
 | **Funding Round**                      | **Proposals & 500 OCEAN in Wallet By**      | Due Diligence Window |  **Voting Starts**     | **Voting Ends**           | **Funding Deadline** | **Total Round Funding Available** |
 | --                             | --                        | --             | --             |  --                             | -- | -- |
