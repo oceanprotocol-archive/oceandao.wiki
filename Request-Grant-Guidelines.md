@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 ## This page should help you navigate all aspects regarding the grants & funding process.
 
 ## Key Acitvities
