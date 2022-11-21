@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 ## Tech Earmarks
 
 The mission of [Core Tech WG](https://docs.google.com/document/d/1ouW4oxKEgyaBeiZew4bd9HFwbNUiwReK0A2Ww7jmAik/edit#) is: to steward community initiatives towards high-impact technical outcomes. This includes identifying high-priority tech projects (e.g. earmarks), find teams to work on them, and help shepherd those projects to completion.
