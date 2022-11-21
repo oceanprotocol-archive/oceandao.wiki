@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 ### Frequently Asked Questions
 
 - Q: Is voting from exchanges or with OCEAN currently provided as liquidity on Ocean Market currently possible?
