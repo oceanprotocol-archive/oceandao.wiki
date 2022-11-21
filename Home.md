@@ -2,6 +2,16 @@
 
 ###
 
+## OceanDAO Grants Status
+
+OceanDAO Grants was superseded by a more decentralized & automated approach to OceanDAO. Round 23 (Nov 2022) was the final round. [Here are details](https://blog.oceanprotocol.com/oceandao-is-going-fully-decentralized-and-autonomous-cb4b725e0360). 
+
+We retain content for posterity.
+
+⚠️CONTENT BELOW IS OBSOLETE.⚠️
+
+----
+
 **QUICK LINKS:** 
 
  
@@ -19,7 +29,7 @@
 
 These are grants to the Ocean community, curated by the community. 
 
-Update: OceanDAO Grants are winding down, to be superseded by a more decentralized & automated approach to OceanDAO. R23 (Nov 2022) is the final round. [Here are details](https://blog.oceanprotocol.com/oceandao-is-going-fully-decentralized-and-autonomous-cb4b725e0360). 
+Update: 
 
 
 ## Discussion
