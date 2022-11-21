@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 ## Get verified on BrightID
 You must have at least first-level verification(meets) on BrightId to proceed with the steps below.  
 
