@@ -1,3 +1,10 @@
+OceanDAO Grants has wound down. We retain content for posterity.
+
+⚠️CONTENT BELOW IS OBSOLETE⚠️
+
+----
+
+
 If you would like to support OceanDAO by improving our sybil-protection, and boost your voting power by 400% at the same time, here is how:
 
 1. [Download BrightID App](https://www.brightid.org/)
