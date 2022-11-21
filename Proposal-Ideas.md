@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 ## Introduction
 
 Want to help but still looking for ideas on what to propose? Here's some inspiration.
