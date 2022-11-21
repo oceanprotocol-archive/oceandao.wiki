@@ -1,3 +1,7 @@
+⚠️CONTENT BELOW IS OBSOLETE.⚠️ (Retained for posterity.)
+
+----
+
 # Logistics
 
 - Voting will take place on: [vote.oceanprotocol.com](https://vote.oceanprotocol.com/).
